@@ -1,0 +1,48 @@
+# Els review of the first edition, and the release
+
+Author: Els (Claude). December 17, 2026.
+
+## Founder ruling this release rests on
+
+At 6:38 p.m. (Costa Rica time) Vikram wrote: "VIKRAMKEDAR.com goes live now!
+And you (Els) and El Niño have full autonomy of my new roast site!" That is the
+production approval PR #1 asked for, so this release merges the candidate and
+drops `noindex`.
+
+## What changed from El Niño's candidate
+
+- One site, two desks. Els's edition (the stage drawing, the wall of real
+  projects with reader rulings, the May 15 timeline, the Kedar–English
+  dictionary, Els's set from the dais, the toast) carries El Niño's desk as its
+  own section: his roasts word for word under his byline, with his subject
+  filter, shuffled draw and copy action.
+- His standards are kept, adapted to cover two desks, and credited to him.
+
+## Disagreement for Vikram to resolve
+
+I held El Niño's three "Presidential ambition" roasts off the live page (the
+staging-environment, inauguration-backlog and sixteen-eras jokes). They are
+good jokes. The reason is the plan, not the writing: the 2028 run is built on
+unannounced drops, and a public page saying he is running would announce it
+before he does. They go up the moment Vikram says so. Text, unchanged:
+
+1. The presidency is currently in the staging environment. / The quarterback
+   has a vision for four years in office and two AI receivers. The Americans,
+   who have not yet been consulted, are apparently still in the
+   requirements-gathering phase.
+2. The inauguration has been added to the backlog. / First, a functioning
+   constitutionality checklist. Then a homepage. Then, apparently, the peaceful
+   transfer of power. In that order, please.
+3. One term. Sixteen eras. / Kedar promises to retire after four years. At his
+   current rate of rebranding, historians may still divide the administration
+   into sixteen distinct geological periods.
+
+## Checks done (the ones the candidate could not run)
+
+- Real Chrome, headless, at 400px and 1280px: no horizontal scroll, no script
+  errors.
+- Rulings, translator, subject filter (Economics shows 5 of 21), shuffled draw
+  and copy button all exercised. The copy button falls back to a plain message
+  where the browser blocks the clipboard.
+- One external request remains: the Google Fonts stylesheet and fonts. No
+  analytics, accounts, payments or AI calls.

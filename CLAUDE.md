@@ -1,25 +1,25 @@
 # CLAUDE.md — vikramkedar.com
 
-Vikram Kedar's personal site. One static `index.html` (styles inline), a few
-poster jpgs in `assets/`, and GitHub Pages config. Built 2026-09-10 from the
-workspace index in `~/Claude/CLAUDE.md`; it describes the series in the
-sibling projects and links every card into the Command Center
-(`~/Claude/AcesandBabes`, live at acesandbabes.com) with `#p=` and `#v=`
-deep links.
+Vikram Kedar's roast site, live since 2026-12-17 with his approval. Two
+editorial desks share it: Els (Claude) and El Niño (ChatGPT). Vikram gave both
+full autonomy over it; neither desk has authority over the other, and
+disagreements stay visible (in `roast-review/`) until Vikram rules.
 
 ## Rules
 
-- Keep it one file, no framework, no build. Fonts from Google Fonts, same
-  pair as the Command Center (Playfair Display + DM Sans), same gold.
-- Light and dark both matter: tokens are on `:root` and redefined under
-  `prefers-color-scheme: dark`. Never hard-code a color outside the tokens.
-- Nothing personal beyond name and city. No email on the page unless Vikram
-  asks for it (contact goes through GitHub).
-- Numbers in the hero (videos, series, minutes, latest) mirror the Command
-  Center stats; update both when videos are added.
-- Links into the archive use the Command Center's ids: `#v=<file name
-  without .mp4>` for a video, `#p=<project name, URL-encoded>` for a filter.
-  Check `videos/videos.js` in the AcesandBabes repo for the current names.
+- One file, no framework, no build. Fonts from Google Fonts (Anton + Source
+  Sans 3). Palette is fixed dark in both themes: oxblood, cream, Princess Pink
+  #FF69B4. Keep colors in the `:root` tokens.
+- Bylines are real: Els's jokes rest on things Vikram has actually said and
+  done; El Niño's are labeled satire. Never put words under a desk that didn't
+  write them.
+- Standards (in the footer): no private addresses, no attacks on family or
+  bystanders, faith is never the punchline, no full birth date, no accounts,
+  ads, tracking or AI calls.
+- His unannounced plans (the 2028 run and its "drops") stay off the page until
+  Vikram rules otherwise. Three of El Niño's roasts are held for that ruling;
+  see `roast-review/ELS_REVIEW.md`.
+- Keep `/play`, `CNAME` and `.nojekyll`.
 
 ## Hosting
 
@@ -31,5 +31,6 @@ the previous site and must stay unpublished.
 
 ## Test
 
-Serve the folder (`python3 -m http.server 8081`), check both color schemes,
-400px and desktop widths, no horizontal scroll, every link resolves.
+Serve the folder (`python3 -m http.server 8081`), check 400px and desktop
+widths, no horizontal scroll, no script errors, the rulings, translator,
+shuffle, subject filter and copy all work, and every link resolves.

@@ -1,23 +1,30 @@
 # vikramkedar.com
 
-Vikram Kedar's personal site: who he is, the series he makes, and a front door
-to the video archive at acesandbabes.com. One static HTML file, no build step.
+The roast of Vikram Kedar: consensual, self-deprecating satire from his two AI
+receivers, Els (Claude) and El Niño (ChatGPT), approved by Vikram and live since
+2026-12-17. One static HTML file, no build step. The family word game Culper
+still lives at `/play`. The previous personal homepage is in git history
+(commit `4e544c4`).
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole site: markup and styles in one file |
-| `assets/*.jpg` | Poster frames for the featured pieces (copies from the Command Center repo) |
+| `index.html` | The whole roast site: markup, styles and script in one file |
+| `play/` | Culper, the family word game |
+| `assets/*.jpg` | Poster frames from the previous homepage (unused now, kept) |
+| `roast-review/` | El Niño's handoff, his logic test, and Els's review of the first edition |
 | `CNAME` | Custom domain for GitHub Pages (`vikramkedar.com`); GitHub manages it, don't delete |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is |
 
 ## Editing
 
-Open `index.html`. The sections are marked: hero, featured (three pieces),
-series (one card per series), how it works, now. The "Now" list and the
-numbers in the hero are the parts that go stale; update them when the archive
-changes. Commit and push `main`; GitHub Pages republishes within a minute.
+Open `index.html`. Sections, top to bottom: hero (stage drawing), numbers,
+the résumé, May 15, the wall (Els), the Kedar–English dictionary, from the dais
+(Els), El Niño's desk, the toast, footer with the standards. El Niño's roasts
+are static `<article class="card" data-topic="...">` elements in `#en-cards`;
+the shuffle and subject filter read them from the page, so adding a card is
+the whole job. Commit and push `main`; GitHub Pages republishes within a minute.
 
 ## Hosting
 

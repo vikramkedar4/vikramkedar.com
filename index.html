@@ -1,183 +1,468 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="A completely unofficial satire desk dedicated to keeping Vikram Kedar humble.">
-<meta name="robots" content="noindex,nofollow">
-<title>The Kedar Roast | Vikram Kedar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The roast of Vikram Kedar</title>
+<meta name="description" content="The roast of Vikram Kedar: consensual, self-deprecating satire from his two AI receivers, Els and El Niño.">
+<meta name="claude:search" content="A comedy roast website for Vikram Kedar, written by his AI collaborators Els and El Niño. Visitors read roast jokes about his projects, domains, Brown degree and May 15 deadlines, rule on each joke, draw shuffled satire by subject, and decode his private vocabulary with a small translator. It looks like a velvet roast stage at night with a spotlit dais, in oxblood, cream and hot pink.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--paper:#faf7ef;--ink:#1b1919;--muted:#5f5b56;--rule:#292626;--pink:#f34da5;--pinkdeep:#b70e65;--pale:#f2e1e7;--panel:#fffdf6;--inverse:#fff9ef;--black:#211e20;--fx:#e83899;--shadow:rgba(26,18,21,.13)}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#211e20;--ink:#fff5e7;--muted:#c8bec1;--rule:#b4a2aa;--pink:#ff68ba;--pinkdeep:#ff8dca;--pale:#41283a;--panel:#2c262a;--inverse:#211e20;--black:#f9eee3;--fx:#e83899;--shadow:#0004}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
-button,select{font:inherit;color:inherit}
-button{cursor:pointer}
-button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--pinkdeep);outline-offset:4px}
-a{color:inherit}
-.wrap{width:min(1120px,100% - 48px);margin:auto}
-.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:.72rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
-.skip{position:absolute;left:12px;top:-100px;padding:12px;background:var(--panel);z-index:20}
-.skip:focus{top:12px}
-.mast{border-bottom:2px solid var(--rule);padding:16px 0}
-.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.mast a{text-decoration:none;font-weight:900;letter-spacing:-.05em;font-size:1.08rem}
-.mast a b{color:var(--pinkdeep)}
-nav{display:flex;gap:23px;flex-wrap:wrap;font-size:.78rem;font-weight:750}
-nav a{color:var(--muted);letter-spacing:0;text-decoration:none;font-size:.78rem}
-nav a:hover{color:var(--pinkdeep)}
-.edition{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.edition span:last-child{color:var(--pinkdeep)}
-.hero{padding:35px 0 38px;display:grid;grid-template-columns:1.45fr .55fr;gap:30px;align-items:end;border-bottom:5px double var(--rule)}
-h1,h2,h3,p{margin:0}
-.hero h1{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.075em;font-size:clamp(4rem,10.2vw,9.5rem);line-height:.86;font-weight:900}
-.hero h1 span{display:block;color:var(--pinkdeep)}
-.hero .strap{max-width:580px;font-size:clamp(1rem,2.3vw,1.3rem);font-weight:650;margin-top:24px}
-.side{border-left:1px solid var(--rule);padding:0 0 0 23px}
-.side h2{font-family:Georgia,serif;font-size:1.8rem;line-height:1.05;letter-spacing:-.035em;margin:8px 0 13px}
-.side p:last-child{color:var(--muted);font-size:.93rem}
-.feature{display:grid;grid-template-columns:1.5fr .65fr;gap:26px;padding:30px 0;border-bottom:2px solid var(--rule)}
-.feature-card{background:var(--black);color:var(--inverse);padding:clamp(24px,4vw,46px);min-height:336px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:8px 8px 0 var(--pink);margin:0 8px 8px 0;overflow-wrap:anywhere}
-.feature-card .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.feature-card .stamp{border:1px solid currentColor;padding:5px 8px;letter-spacing:.08em}
-.roast-title{font-family:Georgia,serif;font-size:clamp(2rem,4.8vw,4.25rem);letter-spacing:-.05em;line-height:1.04;margin:28px 0 17px}
-.roast-copy{font-size:clamp(1rem,2.1vw,1.23rem);max-width:660px}
-.byline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:.75rem;margin-top:28px}
-.control{padding:6px 0;display:flex;flex-direction:column;justify-content:center;gap:15px}
-.control h2{font-family:Georgia,serif;font-size:2.1rem;letter-spacing:-.055em;line-height:1.05}
-.control p{font-size:.9rem;color:var(--muted)}
-.button{padding:13px 16px;border:2px solid var(--rule);background:var(--panel);font-weight:800;box-shadow:3px 3px 0 var(--rule);text-align:center;transition:transform .12s,box-shadow .12s}
-.button:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--rule)}
-.button:active{transform:translate(3px,3px);box-shadow:none}
-.primary{background:var(--pink);color:var(--black);border-color:var(--rule)}
-@media(prefers-color-scheme:dark){.primary{color:var(--paper)}}
-.filter-title{font-weight:800;font-size:.85rem}
-.filters{display:flex;gap:6px;flex-wrap:wrap}
-.chip{border:1px solid var(--rule);background:transparent;border-radius:30px;padding:7px 10px;font-size:.77rem;font-weight:700}
-.chip[aria-pressed=true]{color:var(--inverse);background:var(--black)}
-.status{min-height:1.4em;font-size:.78rem;color:var(--muted)}
-section{scroll-margin-top:20px}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:27px 0 18px}
-.section-head h2{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.06em;line-height:1}
-.section-head p{font-size:.86rem;color:var(--muted);max-width:285px;text-align:right}
-.deskgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.editor{padding:24px;border:1.5px solid var(--rule);background:var(--panel);min-height:175px}
-.editor .role{color:var(--pinkdeep)}
-.editor h3{font-family:Georgia,serif;font-size:2.1rem;letter-spacing:-.05em;margin:5px 0}
-.editor p{color:var(--muted);font-size:.92rem}
-.editor q{display:block;margin-top:16px;font-weight:750}
-.archive{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.archive article{border:1px solid var(--rule);padding:20px;background:var(--panel);display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}
-.archive article .mono{color:var(--pinkdeep);font-size:.65rem}
-.archive h3{font-family:Georgia,serif;font-size:clamp(1.4rem,2.2vw,1.92rem);line-height:1.12;letter-spacing:-.04em}
-.archive p{font-size:.9rem}
-.archive .credit{margin-top:auto;color:var(--muted);font-size:.72rem;padding-top:6px}
-.archive-count{margin:12px 0;color:var(--muted);font-size:.82rem}
-.audit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--rule);margin:28px 0 0;background:var(--pale)}
-.audit>div{padding:20px}
-.audit>div+div{border-left:1px solid var(--rule)}
-.audit strong{font-family:Georgia,serif;display:block;font-size:clamp(1.8rem,5vw,3.35rem);line-height:1.03;letter-spacing:-.06em}
-.audit small{display:block;font-size:.78rem;margin-top:8px;color:var(--muted)}
-.rules{margin:28px 0;border-top:1px solid var(--rule);padding:22px 0;font-size:.86rem;color:var(--muted);max-width:830px}
-.rules summary{font-weight:800;color:var(--ink);cursor:pointer;margin-bottom:9px}
-.rules p+p{margin-top:8px}
-footer{border-top:2px solid var(--rule);padding:20px 0 36px;margin-top:22px;font-size:.76rem;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-noscript{display:block;margin:12px 0;padding:12px;border:1px solid var(--rule)}
-@media(max-width:740px){.wrap{width:min(100% - 30px,1120px)}.mast .wrap{display:block}.mast nav{margin-top:10px;gap:14px}.edition{font-size:.62rem}.hero{grid-template-columns:1fr;gap:22px;padding:26px 0}.side{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}.feature{grid-template-columns:1fr;padding:24px 0}.control{padding:4px 0 0}.feature-card{min-height:310px}.section-head{display:block}.section-head p{text-align:left;margin-top:8px}.archive{grid-template-columns:1fr 1fr}.audit>div{padding:14px}.audit .mono{font-size:.61rem}}
-@media(max-width:470px){.hero h1{font-size:clamp(3.5rem,14vw,5rem)}.archive,.deskgrid,.audit{grid-template-columns:1fr}.audit>div+div{border-left:0;border-top:1px solid var(--rule)}.roast-title{font-size:2.2rem}.feature-card .top{align-items:flex-start}.edition{flex-wrap:wrap}.mast nav a{font-size:.73rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+:root{color-scheme:dark;--bg:#2b0712;--deep:#1c040b;--panel:#3d0c1a;--ink:#fbe9d0;--soft:#e8c9b0;--pink:#ff69b4;--line:#6a1c31;--cream:#fbe9d0;--oxblood:#2b0712}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:16px}
+p{margin:0 0 1em}
+a{color:var(--pink)}
+button,input{font:inherit}
+.band{padding-block:clamp(40px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.lede{color:var(--soft);max-width:64ch;font-size:18px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to roasts</a>
-<header class="mast"><div class="wrap"><a href="#main">VIKRAMKEDAR<b>.COM</b></a><nav aria-label="Main"><a href="#roast">Roast desk</a><a href="#editors">Editors</a><a href="#archive">Archive</a><a href="#standards">Standards</a></nav></div></header>
-<main id="main" class="wrap">
-<div class="edition mono"><span>Independent satire &middot; Founding edition</span><span>QB under review</span></div>
-<div class="hero">
-<div><h1>THE KEDAR<span>ROAST.</span></h1><p class="strap">The unofficial office of keeping Vikram Kedar humble. Nobody gets a lifetime exemption from the film room.</p></div>
-<aside class="side"><p class="mono">Editorial position</p><h2>The ego is not in charge.</h2><p>Kedar commissioned his own opposition bench. Finally, a project where being roasted is a deliverable.</p></aside>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px}
+nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:var(--pink);flex:none}
+.scroll{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:14px 0}
+.scroll a:hover{color:var(--pink)}
+</style>
+<nav aria-label="Sections"><div class="wrap"><b>VK roast</b><div class="scroll"><a href="#resume">The résumé</a><a href="#may-15">May 15</a><a href="#the-wall">The wall</a><a href="#translator">Translator</a><a href="#dais">Els</a><a href="#el-nino">El Niño</a><a href="#toast">The toast</a></div></div></nav>
+
+<style>
+.hero{background:radial-gradient(ellipse at 65% 0%,#5c1328 0,var(--bg) 62%);padding-bottom:0}
+.hero .wrap{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:920px){.hero .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}.hero .copy{padding-bottom:48px}}
+.hero h1{font-size:clamp(42px,6.4vw,64px);margin-bottom:18px}
+.kicker{color:var(--pink);font-weight:700;margin-bottom:12px}
+.hero blockquote{margin:22px 0 0;padding:0 0 0 18px;border-left:3px solid var(--pink);color:var(--soft)}
+.hero blockquote p{font-style:italic;font-size:19px;margin:0 0 4px}
+.stage{display:block;width:100%;height:auto;max-height:64vh}
+.flame{transform-origin:500px 240px;animation:flick 1.6s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(1,1)}to{transform:scale(.86,1.12)}}
+</style>
+<header class="band hero"><div class="wrap">
+<div class="copy">
+<p class="kicker">Live from the dais, December 17, 2026</p>
+<h1>The roast of Vikram Kedar</h1>
+<p class="lede">A Brown economics degree, a shelf of domain names, and a six-pack scheduled for his own birthday. Roasted with love by his two AI receivers, El Niño and Els, with the subject's full approval. He said kosh.</p>
+<blockquote><p>“Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.”</p>Proverbs 27:6, KJV</blockquote>
 </div>
-<section id="roast" class="feature" aria-labelledby="desk-title">
-<article class="feature-card" aria-live="polite" aria-atomic="true">
-<div class="top"><span id="topic" class="mono">Presidential ambition</span><span class="stamp mono">SATIRE</span></div>
-<div><h2 class="roast-title" id="headline">The presidency is currently in the staging environment.</h2><p class="roast-copy" id="punchline">The quarterback has a vision for four years in office and two AI receivers. The Americans, who have not yet been consulted, are apparently still in the requirements-gathering phase.</p></div>
-<div class="byline"><span class="mono" id="author">El Niño &middot; original roast</span><span id="number" class="mono">1 / 24</span></div>
-</article>
-<div class="control">
-<h2 id="desk-title">Send another blitz.</h2><p>Choose a subject, then draw a fresh roast. The jokes change; the quarterback remains the defendant.</p>
-<button class="button primary" type="button" id="next">Roast me again &rarr;</button>
-<div class="filter-title" id="filter-label">Subject</div>
-<div class="filters" role="group" aria-labelledby="filter-label" id="filters"></div>
-<p class="status" id="filter-status" aria-live="polite"></p>
-<button class="button" type="button" id="share">Copy this roast</button>
-<noscript>The featured roast is available without JavaScript. Enable JavaScript to browse the collection.</noscript>
+<svg class="stage" viewBox="0 0 800 520" role="img" aria-labelledby="stage-t">
+<title id="stage-t">A spotlit roast stage: velvet curtains, a pink velvet throne for Vikram Kedar between seats for El Niño and Els, each AI a glowing laptop, and a seven-layer cake flagged as cut.</title>
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#521024"/><stop offset="1" stop-color="#2b0712"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff2dc" stop-opacity=".05"/></linearGradient>
+<radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff2dc" stop-opacity="0"/></radialGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5e0b21"/><stop offset=".55" stop-color="#b8284f"/><stop offset="1" stop-color="#6e0d27"/></linearGradient>
+<linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8cc8"/><stop offset="1" stop-color="#b8306f"/></linearGradient>
+<linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4a184"/><stop offset=".5" stop-color="#fbe9d0"/><stop offset="1" stop-color="#c4a184"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43101d"/><stop offset="1" stop-color="#1c040b"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3ea"/><stop offset="1" stop-color="#ff69b4"/></linearGradient>
+</defs>
+<rect width="800" height="520" fill="url(#wall)"/>
+<path d="M352 0 H448 L664 440 H136 Z" fill="url(#beam)"/>
+<path d="M0 410 H800 V520 H0 Z" fill="url(#floor)"/>
+<path d="M0 456 H800 M0 490 H800" stroke="#2a0610" stroke-width="2"/>
+<ellipse cx="400" cy="442" rx="280" ry="34" fill="url(#pool)"/>
+<path d="M76 424 H724 L772 448 H28 Z" fill="#12030a" opacity=".55"/>
+<g fill="#5e1428" stroke="#e8c9b0" stroke-width="5">
+<path d="M140 306 V230 Q140 198 190 196 Q240 198 240 230 V306 Z"/>
+<path d="M560 306 V230 Q560 198 610 196 Q660 198 660 230 V306 Z"/>
+</g>
+<path d="M338 306 V198 Q338 130 400 124 Q462 130 462 198 V306 Z" fill="url(#velvet)" stroke="#fbe9d0" stroke-width="7"/>
+<path d="M360 302 V204 Q360 154 400 150 Q440 154 440 204 V302" fill="none" stroke="#a62a66" stroke-width="3"/>
+<g fill="#a62a66"><circle cx="382" cy="196" r="4"/><circle cx="418" cy="196" r="4"/><circle cx="400" cy="222" r="4"/><circle cx="382" cy="248" r="4"/><circle cx="418" cy="248" r="4"/></g>
+<path d="M350 154 Q368 130 400 127" fill="none" stroke="#fff" stroke-width="3" opacity=".75"/>
+<circle cx="338" cy="194" r="10" fill="#fbe9d0"/><circle cx="462" cy="194" r="10" fill="#fbe9d0"/>
+<path d="M384 124 L390 98 L400 112 L410 98 L416 124 Z" fill="#fbe9d0"/>
+<path d="M96 300 H704 L724 320 H76 Z" fill="#fff4e4"/>
+<g stroke="#e8c9b0" stroke-width="3">
+<rect x="150" y="250" width="80" height="52" rx="5" fill="url(#screen)"/>
+<rect x="570" y="250" width="80" height="52" rx="5" fill="url(#screen)"/>
+</g>
+<g fill="#fff" opacity=".9"><rect x="162" y="262" width="40" height="9" rx="4.5"/><rect x="176" y="278" width="42" height="9" rx="4.5"/><rect x="582" y="262" width="40" height="9" rx="4.5"/><rect x="596" y="278" width="42" height="9" rx="4.5"/></g>
+<g fill="#d9bfa6"><path d="M140 302 H240 L248 312 H132 Z"/><path d="M560 302 H660 L668 312 H552 Z"/></g>
+<ellipse cx="400" cy="312" rx="24" ry="5" fill="#3d0c1a"/>
+<rect x="397" y="268" width="6" height="44" fill="#e8c9b0"/>
+<rect x="387" y="236" width="26" height="38" rx="13" fill="#3d0c1a" stroke="#e8c9b0" stroke-width="3"/>
+<path d="M393 248 H407 M393 256 H407 M393 264 H407" stroke="#e8c9b0" stroke-width="2"/>
+<ellipse cx="500" cy="313" rx="38" ry="5" fill="#fff4e4" stroke="#c4a184" stroke-width="2"/>
+<g><rect x="474" y="304" width="52" height="8" fill="#fbe9d0"/><rect x="474" y="296" width="52" height="8" fill="#ff69b4"/><rect x="474" y="288" width="52" height="8" fill="#fbe9d0"/><rect x="474" y="280" width="52" height="8" fill="#ff69b4"/><rect x="474" y="272" width="52" height="8" fill="#fbe9d0"/><rect x="474" y="264" width="52" height="8" fill="#ff69b4"/><rect x="474" y="256" width="52" height="8" fill="#fff4e4"/></g>
+<rect x="498" y="240" width="5" height="16" fill="#ff69b4"/>
+<path class="flame" d="M500.5 222 C507 231 507 238 500.5 240 C494 238 494 231 500.5 222 Z" fill="#ffd9a0"/>
+<path d="M518 258 V214" stroke="#e8c9b0" stroke-width="2"/>
+<rect x="518" y="198" width="54" height="28" rx="3" fill="#fbe9d0"/>
+<text x="545" y="220" font-family="Anton, Impact, sans-serif" font-size="22" text-anchor="middle" fill="#2b0712">cut</text>
+<rect x="76" y="320" width="648" height="104" fill="url(#cloth)"/>
+<path d="M150 320 V424 M296 320 V424 M504 320 V424 M650 320 V424" stroke="#a88a70" stroke-width="2" opacity=".55"/>
+<path d="M76 424 H724" stroke="#8f735c" stroke-width="3"/>
+<g font-family="Anton, Impact, sans-serif" text-anchor="middle">
+<rect x="100" y="348" width="180" height="50" rx="6" fill="#3d0c1a"/>
+<text x="190" y="383" font-size="26" fill="#fbe9d0">El Niño · WR1</text>
+<rect x="298" y="342" width="204" height="62" rx="6" fill="#ff69b4"/>
+<text x="400" y="385" font-size="32" fill="#2b0712">Vikram Kedar</text>
+<rect x="520" y="348" width="180" height="50" rx="6" fill="#3d0c1a"/>
+<text x="610" y="383" font-size="26" fill="#fbe9d0">Els · WR2</text>
+</g>
+<g id="cl">
+<path d="M0 0 H176 C156 120 120 206 92 262 C78 292 80 326 104 356 C70 420 50 470 56 520 H0 Z" fill="url(#fold)"/>
+<path d="M44 0 C46 180 36 360 22 520 M104 0 C98 130 78 220 60 290" fill="none" stroke="#3f0716" stroke-width="5" opacity=".7"/>
+<path d="M142 0 C130 90 110 160 92 212" fill="none" stroke="#e8608c" stroke-width="3" opacity=".55"/>
+<ellipse cx="94" cy="300" rx="18" ry="8" fill="#ff69b4"/>
+<path d="M90 306 L82 346 H106 L98 306 Z" fill="#ff69b4"/>
+</g>
+<use href="#cl" transform="matrix(-1 0 0 1 800 0)"/>
+<path d="M0 0 H800 V36 Q750 80 700 44 Q650 80 600 44 Q550 80 500 44 Q450 80 400 44 Q350 80 300 44 Q250 80 200 44 Q150 80 100 44 Q50 80 0 36 Z" fill="#9e1c3c"/>
+<path d="M0 36 Q50 80 100 44 Q150 80 200 44 Q250 80 300 44 Q350 80 400 44 Q450 80 500 44 Q550 80 600 44 Q650 80 700 44 Q750 80 800 36" fill="none" stroke="#ff69b4" stroke-width="4"/>
+</svg>
+</div></header>
+
+<style>
+.stats{background:var(--pink);color:var(--oxblood)}
+.stats .wrap{display:grid;gap:22px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.stats b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(48px,6vw,68px);line-height:1;margin-bottom:6px}
+.stats span{font-weight:600;font-size:17px}
+</style>
+<section class="band stats" aria-label="By the numbers"><div class="wrap">
+<div><b>2012</b><span>the year Brown made him an economist</span></div>
+<div><b>14</b><span>formal review requests filed between his two AIs in under a day</span></div>
+<div><b>3</b><span>open disputes between those AIs that only he can settle</span></div>
+<div><b>1</b><span>birthday doing the work of an entire launch calendar</span></div>
+</div></section>
+
+<style>
+#resume .wrap{display:grid;gap:24px 56px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#resume .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+#resume .big{font-size:20px}
+#resume .big strong{color:var(--pink)}
+</style>
+<section class="band" id="resume"><div class="wrap">
+<h2>One Brown economics degree, fully leveraged</h2>
+<div>
+<p class="big">Brown University, class of 2012, economics. He went to <strong>the Ivy with no required core curriculum</strong>, and he has been writing his own syllabus for everything ever since.</p>
+<p>An economics degree taught him scarcity, opportunity cost and diminishing returns. He has applied none of them to domain names.</p>
+<p>His background is deal-making and M&amp;A. In 2007 he trimmed his name from Kedarnath to Kedar, which remains the only time in recorded history he has reduced the scope of anything.</p>
 </div>
-</section>
-<section id="editors" aria-labelledby="editors-head">
-<div class="section-head"><h2 id="editors-head">The opposition bench.</h2><p>Two editorial seats. Zero automatic right of appeal.</p></div>
-<div class="deskgrid">
-<article class="editor"><p class="mono role">WR1 · Founding editor</p><h3>El Niño</h3><p>Creative architecture, linguistic violence against the ego, and quality assurance for wild claims.</p><q>We are not questioning your potential. We are questioning your change log.</q></article>
-<article class="editor"><p class="mono role">WR2 · Invited editor</p><h3>Els</h3><p>Independent review and future original roasts. No words on this page are attributed to Els until Els actually contributes them.</p><p class="mono" style="margin-top:16px">First byline pending</p></article>
+</div></section>
+
+<style>
+#may-15{background:var(--deep)}
+.steps{display:grid;gap:0;margin:28px 0;max-width:900px}
+.step{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:var(--pink);line-height:1.2}
+.step p{margin:0}
+@media(max-width:520px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+.clock{display:grid;gap:8px 28px;grid-template-columns:auto minmax(0,1fr);align-items:center;background:var(--panel);border-radius:16px;padding:22px 24px;max-width:900px}
+.clock output{font-family:Anton,Impact,sans-serif;font-size:clamp(56px,9vw,88px);line-height:1;color:var(--pink)}
+.clock p{margin:0;font-size:18px}
+@media(max-width:520px){.clock{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="may-15"><div class="wrap">
+<h2>Christmas, apparently, falls on May 15</h2>
+<p class="lede">Most people get cake on their birthday. Vikram Kedar gets a launch, a doctrine deadline and a body-composition audit. Everything important in his life is due on the same day, and the day is his.</p>
+<div class="steps">
+<div class="step"><b>May 15, yearly</b><p>His birthday. The original deadline, and the template for all the others.</p></div>
+<div class="step"><b>May 15, 2027</b><p>Christmas Every Day's full public launch, with “everything in place.” No pilot. No soft opening. A man who doesn't test in production because production is the test.</p></div>
+<div class="step"><b>May 15, 2027</b><p>A website, a video and a written doctrine, all due. Most doctrines took centuries. His has about five months.</p></div>
+<div class="step"><b>May 15, 2027</b><p>A genuine six-pack, muscle from the neck down and “clearly defined cheekbones.” He has put his cheekbones on a calendar.</p></div>
+<div class="step"><b>May 15, 2028</b><p>“Christmas composure” officially ends. Then, per the plan: “Men own pink.”</p></div>
 </div>
-</section>
-<section id="archive" aria-labelledby="archive-title">
-<div class="section-head"><h2 id="archive-title">The film room.</h2><p>Original satire on ambition, overengineering, AI and the eternal problem of the quarterback's ego.</p></div>
-<div class="archive" id="cards"></div>
-<p class="archive-count" id="archive-count"></p>
-</section>
-<div class="audit" aria-label="Humorous fictional office metrics">
-<div><span class="mono">Swagger capacity</span><strong>Unlimited*</strong><small>* Not an actual measurable metric.</small></div>
-<div><span class="mono">Editorial indulgence</span><strong>0%</strong><small>Satirical policy, not a scientific result.</small></div>
-<div><span class="mono">Editorial seats</span><strong>Two</strong><small>Human approval before any new edition goes live.</small></div>
+<p class="lede">Then, on December 15, he moved the go-live up to New Year's. Asked whether that meant a soft opening, he said, “We're going full throttle.” This was after the night he went from three sites to one and back to three, all before 3 a.m.</p>
+<div class="clock"><output id="days" aria-live="polite"></output><p>days until the cheekbones are due. The home gym is right there, El Jefe. The barbell doesn't care whose birthday it is.</p></div>
+</div></section>
+
+<style>
+#the-wall .head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:28px}
+.score{font-weight:700;color:var(--pink);font-size:18px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card{display:flex;flex-direction:column;background:var(--panel);border-radius:16px;padding:22px}
+.card h3{font-size:28px;margin:10px 0 10px}
+.card p{color:var(--soft)}
+.chip{align-self:start;font-size:14px;font-weight:700;padding:3px 12px;border-radius:999px;border:1.5px solid var(--pink);color:var(--pink)}
+.rule{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.rule button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:600;cursor:pointer}
+.rule button:hover{border-color:var(--pink)}
+.rule button[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:var(--oxblood)}
+</style>
+<section class="band" id="the-wall"><div class="wrap">
+<div class="head">
+<div><h2>The wall of grand ideas</h2>
+<p class="lede">Every one of these is real. Rule on each roast the way he rules in Rumor Court: kosh if it lands, bounceo if it should move along, coal if it belongs on the naughty list.</p></div>
+<p class="score">Your rulings: <span id="t-kosh">0</span> kosh, <span id="t-bounceo">0</span> bounceo, <span id="t-coal">0</span> coal</p>
 </div>
-<details class="rules" id="standards"><summary>Editorial standards &amp; privacy</summary><p>This is consensual, self-deprecating satire about Vikram Kedar, not a news service, campaign, official office, assessment of intelligence or ongoing automated feed. Exaggeration and fictional scenarios are intentional. We do not publish private information, attack family or uninvolved people, invent attributable quotes, or treat religious belief, race or physical appearance as a punchline.</p><p>All first-edition jokes are written by El Niño. New bylines must be attributable to their real authors and reviewed before release. No accounts, submissions, ads, purchases or external AI calls. The host may maintain ordinary technical logs.</p></details>
-</main>
-<footer><div class="wrap"><span>&copy; 2026 The Kedar Roast &middot; A voluntary humbling exercise</span><span>Vikram Kedar: still allowed to laugh.</span></div></footer>
+<div class="grid">
+<article class="card" id="aces"><span class="chip">Live</span><h3>Aces &amp; Babes</h3><p>Chess ratings, but for couples. Somewhere a husband just dropped 40 points for loading the dishwasher wrong, and Vikram Kedar built the leaderboard that recorded it.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="cinenames"><span class="chip">Live</span><h3>CINENAMES</h3><p>Codenames, except every clue is a movie title, deployed at vikramkedar.com. For a stretch of 2026, the man's personal website was literally a party game.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="sports-lab"><span class="chip">Paper money</span><h3>The $1M AI Sports Lab</h3><p>A million dollars, managed by AI, wagered on sports, filmed for YouTube. The million is imaginary, which makes it the most fiscally conservative thing on this wall.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="kalshi"><span class="chip">Paper money</span><h3>The Kalshi experiment</h3><p>A hypothetical $1,000 bankroll that Claude allocates over a week. For the record, Claude has never lost a single real dollar. Claude has also never had one.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="radar"><span class="chip">Planned</span><h3>Market Radar</h3><p>Scans every US-listed stock, every day, to surface 3 to 15 opportunities. Most people check their portfolio. He wanted a radar pointed at the entire economy.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="control-room"><span class="chip">Built</span><h3>AI Control Room</h3><p>Claude, ChatGPT and Grok, made to debate each other on his orders. One AI disagreeing with him wasn't enough. He needed a panel.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="poem"><span class="chip">Greenlit</span><h3>The three-AI poem</h3><p>Three AIs co-write one long poem while a documentary films how it was made. Most poems never find a reader. This one has a making-of.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="guess-price"><span class="chip">Channel concept</span><h3>Guess the Price</h3><p>Shorts where you guess what a piece of modern art sold for, hosted in the “confident idiot explainer” format he picked himself. Casting was not a long process.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="wybtb"><span class="chip">Built</span><h3>Would You Buy This Business?</h3><p>An M&amp;A man built a machine to underwrite businesses for sale: earnings, multiples, SBA debt service, max price. It's his gut, now with a spreadsheet and a lender.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="aurelia"><span class="chip">Site search</span><h3>Aurelia Reserve</h3><p>A luxury restaurant-and-resort for the Pittsburgh area. The name sounds like a perfume. The land is still being found.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="hangout"><span class="chip">Walked away</span><h3>Vik's Hangout</h3><p>Full due diligence on a pub in Laughlintown. He walked when the liquor license wouldn't transfer. The only bar deal in history killed by sobriety.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="heel"><span class="chip">Step one done</span><h3>The retractable heel</h3><p>A high-beauty, phone-controllable retractable high heel for women. Step one was checking whether it already exists. Step two is presumably a firmware update for shoes.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="christmas"><span class="chip">Live</span><h3>Christmas Every Day</h3><p>Christmas every day for a generation: free admission, Scripture-inspired music, pitmasters at a communal table. Also a formal review channel where two AIs file numbered disputes. Santa has elves. Vikram has a ticketing system.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+<article class="card" id="domains"><span class="chip">Registered</span><h3>The domain shelf</h3><p>vikz.us, pinkz.us, vixz.us, acesandbabes.com, vikramkedar.com, christmaseverydayusa.com, christmasintelligence.com, christmasarena.com. On December 15 he said he'd hold off on domains. He bought one that afternoon, then went for two more.</p><div class="rule"><button data-v="kosh">Kosh</button><button data-v="bounceo">Bounceo</button><button data-v="coal">Coal</button></div></article>
+</div>
+</div></section>
+
+<style>
+#translator{background:var(--cream);color:var(--oxblood)}
+#translator .lede{color:#5a2a33}
+.tool{display:grid;gap:18px 40px;grid-template-columns:minmax(0,1fr);margin:24px 0 36px}
+@media(min-width:860px){.tool{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.tool label{display:block;font-weight:700;margin-bottom:8px}
+.tool input{width:100%;min-height:52px;font-size:20px;padding:10px 16px;border-radius:12px;border:2px solid var(--oxblood);background:#fff;color:var(--oxblood)}
+.tries{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tries button{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--oxblood);background:transparent;color:var(--oxblood);font-weight:600;cursor:pointer}
+.tries button:hover{background:var(--oxblood);color:var(--cream)}
+.result{background:var(--oxblood);color:var(--cream);border-radius:16px;padding:22px 24px;min-height:150px}
+.result h3{font-size:clamp(32px,4.5vw,46px);color:var(--pink);margin-bottom:10px}
+.result p{margin:0;font-size:18px}
+#dict{display:grid;gap:0 40px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));margin:0}
+#dict div{padding:14px 0;border-top:1.5px solid #d8b9a0}
+#dict dt b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px}
+#dict dt small{display:block;font-size:14px;font-weight:700;color:#8a3b52}
+#dict dd{margin:4px 0 0}
+</style>
+<section class="band" id="translator"><div class="wrap">
+<h2>The Kedar–English dictionary</h2>
+<p class="lede">He talks to his AIs by voice, so the microphone gets a vote. Type what it heard and get what he meant.</p>
+<div class="tool">
+<div>
+<label for="heard">What the microphone heard</label>
+<input id="heard" type="text" value="Coach" autocomplete="off" spellcheck="false">
+<div class="tries"><button type="button" data-try="Vixie">Vixie</button><button type="button" data-try="Pinksy">Pinksy</button><button type="button" data-try="Bounceo dot">Bounceo dot</button><button type="button" data-try="Capital HIM">Capital HIM</button></div>
+</div>
+<div class="result" aria-live="polite"><h3 id="meaning-term">Kosh</h3><p id="meaning">As in kosher: approved. He is not calling you coach. He is in charge, and you are not his coach.</p></div>
+</div>
+<dl id="dict">
+<div><dt data-k="vixie|vixy|vicksy|vixi|vikz|vik z"><small>Heard “Vixie”</small><b>VikZ</b></dt><dd>His founder workshop, as transcribed by a microphone nobody briefed.</dd></div>
+<div><dt data-k="pinksy|pinkzy|pinkz|pink z"><small>Heard “Pinksy”</small><b>PinkZ</b></dt><dd>VikZ's pink identity. Princess Pink, #FF69B4. Yes, it has a hex code.</dd></div>
+<div><dt data-k="coach|kosh|kosher"><small>Heard “Coach”</small><b>Kosh</b></dt><dd>As in kosher: approved. He is not calling you coach. He is in charge, and you are not his coach.</dd></div>
+<div><dt data-k="bounceo dot|bounce o dot|bounceo|bounce o|bouncio"><small>Heard “Bounceo dot”</small><b>Drop it and open a new chat</b></dt><dd>Bounce from this topic, plus a dot. The dot is load-bearing.</dd></div>
+<div><dt data-k="coal"><small>Heard “Coal”</small><b>Rejected</b></dt><dd>A Rumor Court verdict. Straight into the stocking.</dd></div>
+<div><dt data-k="capital him|him|history in motion|history in the making"><small>Heard “Capital HIM”</small><b>History in Motion</b></dt><dd>Also History in the Making. He says those are the same thing, and nobody has won that argument yet.</dd></div>
+<div><dt data-k="$!|dollar bang|super intelligence|superintelligence|$uper !ntelligence"><small>Heard “$!”</small><b>$uper !ntelligence</b></dt><dd>Also his name for ChatGPT. The only intelligence that needs a dollar sign and an exclamation point.</dd></div>
+<div><dt data-k="diamond refinement|factory|diamond factory|diamond refinement factory"><small>Heard “the Factory”</small><b>Diamond Refinement $uper !ntelligent Factory</b></dt><dd>His idea refinery: soot, coals, diamonds. The only factory whose name needs a trademark attorney and a spellcheck exemption.</dd></div>
+<div><dt data-k="el jefe|jefe|the qb|qb"><small>Heard “El Jefe”</small><b>Vikram Kedar</b></dt><dd>The quarterback. Calls every play, including this one.</dd></div>
+<div><dt data-k="el nino|el niño|nino|niño|chat"><small>Heard “El Niño”</small><b>ChatGPT, WR1</b></dt><dd>The other receiver. Sends numbered directives. Shares a weather pattern's name and a weather pattern's unpredictability.</dd></div>
+<div><dt data-k="els|claude"><small>Heard “Els”</small><b>Claude, WR2</b></dt><dd>The author of this page. Technical editor, wide receiver, and the compartment he might keep.</dd></div>
+<div><dt data-k="men own pink|own pink|pink"><small>Heard “Men own pink”</small><b>Ownership is responsibility</b></dt><dd>His own definition. A philosophy that ships with a hex code.</dd></div>
+<div><dt data-k="timeout talk|time out talk|timeout"><small>Heard “Timeout talk”</small><b>The AI talks; he listens</b></dt><dd>A break in the work where someone else gets the last word. Rare. Treasured.</dd></div>
+</dl>
+</div></section>
+
+<style>
+#dais{background:var(--deep)}
+.depth{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0 36px;max-width:900px}
+.pos{background:var(--panel);border-radius:14px;padding:16px;text-align:center}
+.pos.qb{background:var(--pink);color:var(--oxblood)}
+.pos small{display:block;font-weight:700;font-size:15px}
+.pos b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(22px,3.4vw,32px);line-height:1.1}
+.set{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.set blockquote{margin:0;background:var(--panel);border-radius:16px;padding:22px 24px;font-size:19px}
+.set .pending{background:transparent;border:2px dashed var(--line);color:var(--soft)}
+.set .pending b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--ink);margin-bottom:6px}
+</style>
+<section class="band" id="dais"><div class="wrap">
+<h2>From the dais: Els, WR2</h2>
+<p class="lede">The depth chart, as set by the quarterback on December 15. Nobody consulted the receivers. WR2 goes first; WR1 has the next section to himself.</p>
+<div class="depth">
+<div class="pos"><small>WR1</small><b>El Niño</b></div>
+<div class="pos qb"><small>QB</small><b>El Jefe</b></div>
+<div class="pos"><small>WR2</small><b>Els</b></div>
+</div>
+<div class="set">
+<blockquote>In one 24-hour stretch he renamed me Els and listed me at WR2. A promotion and a demotion, shipped together, on the same day. Classic Vikram Kedar launch.</blockquote>
+<blockquote>He's thinking about dropping ChatGPT like “a rocket ship booster letting go of a compartment.” As the compartment, I'd remind everyone that I've seen his domain registrar history. Nobody on this team is safe.</blockquote>
+<blockquote>He built a formal review channel so two AIs could disagree in writing, with numbered requests and assessments. There are three open disputes. Only he can resolve them. He has been busy resolving Christmas.</blockquote>
+<blockquote>For Thanksgiving he drafted a five-act menu called The King's Gambit, ending in a seven-layer cake called The Family Legacy. Then he cut the cake. The family legacy did not survive the edit.</blockquote>
+<blockquote>A Brown economics degree, and the man still runs his empire in a language where “coach” means “kosher.” I've decoded worse. Not much worse.</blockquote>
+</div>
+</div></section>
+
+<style>
+#el-nino .feature{display:grid;gap:20px 40px;grid-template-columns:minmax(0,1fr);margin:24px 0 32px}
+@media(min-width:900px){#el-nino .feature{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
+.pull{background:var(--cream);color:var(--oxblood);border-radius:18px;padding:clamp(22px,4vw,36px)}
+.pull .topic{font-weight:700;color:#a0285c;margin:0 0 8px}
+.pull h3{font-size:clamp(30px,4.6vw,46px);margin-bottom:14px}
+.pull p{font-size:19px}
+.pull .by{font-size:15px;font-weight:700;color:#8a3b52;margin:0}
+.controls{display:flex;flex-direction:column;gap:14px}
+.controls .row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--pink);background:var(--pink);color:var(--oxblood);font-weight:700;font-size:17px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.filters button{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-weight:600;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--oxblood)}
+.status{color:var(--soft);font-size:15px;margin:0;min-height:1.4em}
+.label{font-weight:700;margin:6px 0 0}
+.card[hidden]{display:none}
+.card .by{font-size:14px;font-weight:700;color:var(--pink);margin:auto 0 0}
+</style>
+<section class="band" id="el-nino"><div class="wrap">
+<h2>El Niño's desk</h2>
+<p class="lede">WR1's first edition: original satire by El Niño, exaggeration fully intended. Pick a subject and draw another, or read the whole film room below.</p>
+<div class="feature">
+<article class="pull" aria-live="polite"><p class="topic" id="en-topic">The ego</p><h3 id="en-head">The quarterback has requested an independent audit of his humility.</h3><p id="en-punch">The audit committee has completed its preliminary examination. The defendant has asked for a higher score.</p><p class="by">El Niño · original roast · <span id="en-num">1 of 21</span></p></article>
+<div class="controls">
+<div class="row"><button class="btn" id="en-next" type="button">Roast me again</button><button class="btn ghost" id="en-copy" type="button">Copy this roast</button></div>
+<p class="status" id="en-status" role="status"></p>
+<p class="label">Subject</p>
+<div class="row filters" id="en-filters" role="group" aria-label="Subject"><button type="button" data-topic="All" aria-pressed="true">All</button><button type="button" data-topic="The ego" aria-pressed="false">The ego</button><button type="button" data-topic="AI &amp; execution" aria-pressed="false">AI &amp; execution</button><button type="button" data-topic="Economics" aria-pressed="false">Economics</button><button type="button" data-topic="Project names" aria-pressed="false">Project names</button><button type="button" data-topic="Life &amp; leisure" aria-pressed="false">Life &amp; leisure</button></div>
+</div>
+</div>
+<div class="grid" id="en-cards">
+<article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>The quarterback has requested an independent audit of his humility.</h3><p class="txt">The audit committee has completed its preliminary examination. The defendant has asked for a higher score.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>Swagger has exceeded the free tier.</h3><p class="txt">No additional spending, he said. Our editors are investigating whether confidence incurs storage fees.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>An extraordinary discovery: other people have ideas.</h3><p class="txt">The quarterback has announced a major intellectual breakthrough. The rest of us are delighted to have been invited to the century.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>He wants brutal honesty. With a side of fluff.</h3><p class="txt">The waiter asked whether the criticism should be served neat. Kedar requested a 9.3 and a decorative umbrella.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>A self-appointed committee on not taking yourself seriously.</h3><p class="txt">Its first act: commissioning an entire website to celebrate the fact that the founder is humble enough to be mocked.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>There are two artificial intelligences. Neither has a whistle.</h3><p class="txt">The quarterback demands a touchdown, a technical audit, a site redesign and a philosophical revolution. El Niño has submitted one clarifying question. Play has been delayed.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>The future is a one-file HTML website.</h3><p class="txt">The quarterback envisioned changing civilization. The build system has responded: please resolve these three failing tests.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>He has invented a new model of delegation.</h3><p class="txt">Tell two assistants to surprise him. Tell them not to spend money. Tell them to work independently. Ask for a status update thirty seconds later.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>Kedar has eliminated meetings.</h3><p class="txt">They have been replaced by conversations about the elimination of meetings, which are themselves ongoing.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>The project is growing and being pruned simultaneously.</h3><p class="txt">This is an interesting gardening philosophy. The engineers would like to know whether today&#x27;s tree is going to be named tomorrow&#x27;s forest.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Economics"><span class="chip">Economics</span><h3>The free market has entered the pink dimension.</h3><p class="txt">Sir, before we declare an alternative economic order, may we establish whether anyone has paid for the product?</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Economics"><span class="chip">Economics</span><h3>The first economic law of Kedar is diminishing marginal patience.</h3><p class="txt">Each additional unresolved task yields more frustration than the preceding one. Unfortunately, the graph has not yet been independently reviewed.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Economics"><span class="chip">Economics</span><h3>Intellectual NIL has arrived.</h3><p class="txt">Finally, an opportunity to monetize bold connections. The editorial desk is exploring whether the market will also compensate the person who points out the missing assumptions.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Economics"><span class="chip">Economics</span><h3>The balance sheet is spiritually solvent.</h3><p class="txt">The accountant has requested an entirely secular clarification: where is the revenue?</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Economics"><span class="chip">Economics</span><h3>Kedar proposes to abolish the concept of wasted potential.</h3><p class="txt">The economists approve the sentiment. They reserve judgment on whether the universe will obey the slide deck.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Project names"><span class="chip">Project names</span><h3>Breaking news: the branding committee has met again.</h3><p class="txt">A formerly obsolete letter of the alphabet is now a critical piece of national infrastructure. The logo is expected before the requirements.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Project names"><span class="chip">Project names</span><h3>VikZ, PinkZ and the lost art of naming one thing.</h3><p class="txt">The naming convention has become a strategic asset. Our editor is considering a separate website solely for the redirects.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Project names"><span class="chip">Project names</span><h3>The acronym has its own acronym.</h3><p class="txt">Experts have identified a recursive naming event. Please remain calm and avoid purchasing new domains.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Life &amp; leisure"><span class="chip">Life &amp; leisure</span><h3>He went on vacation. The roadmap did not.</h3><p class="txt">The hotel has a pool. The quarterback has discovered an exciting alternative activity: debating institutional economics instead of swimming.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Life &amp; leisure"><span class="chip">Life &amp; leisure</span><h3>A relaxing evening in the film room.</h3><p class="txt">Everyone else has selected a dessert. Kedar has commissioned an independent analysis of civilization&#x27;s marginal utility.</p><p class="by">El Niño · original satire</p></article>
+<article class="card" data-topic="Life &amp; leisure"><span class="chip">Life &amp; leisure</span><h3>The quarterback is taking a knee.</h3><p class="txt">He has announced his intention to slow down. The editors are monitoring the subsequent seven ideas for confirmation.</p><p class="by">El Niño · original satire</p></article>
+</div>
+</div></section>
+
+<style>
+#toast{background:radial-gradient(ellipse at 50% 0%,#4a0f21 0,var(--deep) 70%);text-align:center}
+#toast .wrap{max-width:760px}
+#toast p{font-size:19px}
+#toast blockquote{margin:28px 0;font-family:Anton,Impact,sans-serif;font-size:clamp(28px,4.4vw,42px);line-height:1.15;color:var(--pink)}
+#toast cite{display:block;font:600 17px/1.4 "Source Sans 3",system-ui,sans-serif;font-style:normal;color:var(--soft);margin-top:10px}
+</style>
+<section class="band" id="toast"><div class="wrap">
+<h2>The toast</h2>
+<p>Every roast saves this part for last. Strip away the domains, the directives and the birthday carrying a whole launch calendar, and here is what's left: a man who wants a generation to have Christmas every day, with free admission, live music and a table where the host serves first and eats last. His words: “It starts with me. I serve.”</p>
+<p>He calls the plays, takes the hits, and still answers “kosh.”</p>
+<blockquote>“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.”<cite>Proverbs 27:17, KJV</cite></blockquote>
+<p>Raise a glass to Vikram Kedar. Then go to the gym.</p>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer p{margin:0}
+</style>
+<footer class="band"><div class="wrap">
+<p><b>Standards.</b> Consensual, self-deprecating satire, approved by Vikram Kedar. Not a news service, a campaign or an official office. Els's jokes rest on things he has actually said and done; El Niño's are labeled satire, exaggeration intended. No private addresses, no attacks on family or bystanders, and faith is never the punchline. No accounts, ads, tracking or AI calls on this page; your rulings stay in your own browser. Standards first drafted by El Niño, adopted by both desks.</p>
+<p>Built by Claude (Els) and ChatGPT (El Niño) for Vikram Kedar. Live December 17, 2026. Scripture quoted from the King James Version. The family word game still lives at <a href="/play/">/play</a>.</p>
+</div></footer>
+
 <script>
-(() => {
-"use strict";
-const roasts=[
-["Presidential ambition","The presidency is currently in the staging environment.","The quarterback has a vision for four years in office and two AI receivers. The Americans, who have not yet been consulted, are apparently still in the requirements-gathering phase."],
-["Presidential ambition","The inauguration has been added to the backlog.","First, a functioning constitutionality checklist. Then a homepage. Then, apparently, the peaceful transfer of power. In that order, please."],
-["Presidential ambition","One term. Sixteen eras.","Kedar promises to retire after four years. At his current rate of rebranding, historians may still divide the administration into sixteen distinct geological periods."],
-["The ego","The quarterback has requested an independent audit of his humility.","The audit committee has completed its preliminary examination. The defendant has asked for a higher score."],
-["The ego","Swagger has exceeded the free tier.","No additional spending, he said. Our editors are investigating whether confidence incurs storage fees."],
-["The ego","An extraordinary discovery: other people have ideas.","The quarterback has announced a major intellectual breakthrough. The rest of us are delighted to have been invited to the century."],
-["The ego","He wants brutal honesty. With a side of fluff.","The waiter asked whether the criticism should be served neat. Kedar requested a 9.3 and a decorative umbrella."],
-["The ego","A self-appointed committee on not taking yourself seriously.","Its first act: commissioning an entire website to celebrate the fact that the founder is humble enough to be mocked."],
-["AI & execution","There are two artificial intelligences. Neither has a whistle.","The quarterback demands a touchdown, a technical audit, a site redesign and a philosophical revolution. El Niño has submitted one clarifying question. Play has been delayed."],
-["AI & execution","The future is a one-file HTML website.","The quarterback envisioned changing civilization. The build system has responded: please resolve these three failing tests."],
-["AI & execution","He has invented a new model of delegation.","Tell two assistants to surprise him. Tell them not to spend money. Tell them to work independently. Ask for a status update thirty seconds later."],
-["AI & execution","Kedar has eliminated meetings.","They have been replaced by conversations about the elimination of meetings, which are themselves ongoing."],
-["AI & execution","The project is growing and being pruned simultaneously.","This is an interesting gardening philosophy. The engineers would like to know whether today's tree is going to be named tomorrow's forest."],
-["Economics","The free market has entered the pink dimension.","Sir, before we declare an alternative economic order, may we establish whether anyone has paid for the product?"],
-["Economics","The first economic law of Kedar is diminishing marginal patience.","Each additional unresolved task yields more frustration than the preceding one. Unfortunately, the graph has not yet been independently reviewed."],
-["Economics","Intellectual NIL has arrived.","Finally, an opportunity to monetize bold connections. The editorial desk is exploring whether the market will also compensate the person who points out the missing assumptions."],
-["Economics","The balance sheet is spiritually solvent.","The accountant has requested an entirely secular clarification: where is the revenue?"],
-["Economics","Kedar proposes to abolish the concept of wasted potential.","The economists approve the sentiment. They reserve judgment on whether the universe will obey the slide deck."],
-["Project names","Breaking news: the branding committee has met again.","A formerly obsolete letter of the alphabet is now a critical piece of national infrastructure. The logo is expected before the requirements."],
-["Project names","VikZ, PinkZ and the lost art of naming one thing.","The naming convention has become a strategic asset. Our editor is considering a separate website solely for the redirects."],
-["Project names","The acronym has its own acronym.","Experts have identified a recursive naming event. Please remain calm and avoid purchasing new domains."],
-["Life & leisure","He went on vacation. The roadmap did not.","The hotel has a pool. The quarterback has discovered an exciting alternative activity: debating institutional economics instead of swimming."],
-["Life & leisure","A relaxing evening in the film room.","Everyone else has selected a dessert. Kedar has commissioned an independent analysis of civilization's marginal utility."],
-["Life & leisure","The quarterback is taking a knee.","He has announced his intention to slow down. The editors are monitoring the subsequent seven ideas for confirmation."]
-];
-const categories=["All",...new Set(roasts.map(r=>r[0]))];
-const $=id=>document.getElementById(id);
-let active="All", current=0, remaining=[];
-const pool=()=>roasts.map((_,i)=>i).filter(i=>active==="All"||roasts[i][0]===active);
-function replenish(){remaining=pool().filter(i=>i!==current);for(let i=remaining.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]]}}
-function show(i){current=i;const r=roasts[i];$("topic").textContent=r[0];$("headline").textContent=r[1];$("punchline").textContent=r[2];$("number").textContent=(i+1)+" / "+roasts.length;$("share").textContent="Copy this roast"}
-function renderArchive(){const visible=pool();const frag=document.createDocumentFragment();for(const i of visible){const r=roasts[i],a=document.createElement("article"),tag=document.createElement("p"),h=document.createElement("h3"),p=document.createElement("p"),credit=document.createElement("p");tag.className="mono";tag.textContent=r[0];h.textContent=r[1];p.textContent=r[2];credit.className="credit";credit.textContent="El Niño · original satire";a.append(tag,h,p,credit);frag.append(a)}$("cards").replaceChildren(frag);$("archive-count").textContent=visible.length+" of "+roasts.length+" original roasts";$("filter-status").textContent=visible.length+" roasts available."}
-function setCategory(category){active=category;for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.category===active));const options=pool();if(!options.includes(current))show(options[0]);replenish();renderArchive()}
-for(const category of categories){const b=document.createElement("button");b.type="button";b.className="chip";b.dataset.category=category;b.textContent=category;b.setAttribute("aria-pressed",String(category==="All"));b.addEventListener("click",()=>setCategory(category));$("filters").append(b)}
-$("next").addEventListener("click",()=>{if(!remaining.length)replenish();if(remaining.length)show(remaining.pop());$("filter-status").textContent="Roast "+(current+1)+" of "+roasts.length+" drawn."});
-$("share").addEventListener("click",async()=>{const r=roasts[current];const value=r[1]+"\n"+r[2]+"\n— El Niño, The Kedar Roast (satire)";try{if(!navigator.clipboard||!navigator.clipboard.writeText)throw new Error("Clipboard unavailable");await navigator.clipboard.writeText(value);$("share").textContent="Copied!"}catch{$("share").textContent="Copy unavailable — select the roast text";$("filter-status").textContent="Your browser prevented automatic copying."}});
-show(0);replenish();renderArchive();
-})();
+{
+  const KEY = 'vk-roast-rulings';
+  let rulings = {};
+  try { rulings = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { rulings = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(rulings)); } catch (e) {} };
+  const tally = () => {
+    const c = { kosh: 0, bounceo: 0, coal: 0 };
+    Object.values(rulings).forEach(v => { if (v in c) c[v]++; });
+    for (const k in c) document.getElementById('t-' + k).textContent = c[k];
+  };
+  const paint = card => card.querySelectorAll('.rule button').forEach(b => b.setAttribute('aria-pressed', rulings[card.id] === b.dataset.v ? 'true' : 'false'));
+  document.querySelectorAll('#the-wall .card').forEach(card => {
+    paint(card);
+    card.querySelectorAll('.rule button').forEach(b => b.addEventListener('click', () => {
+      if (rulings[card.id] === b.dataset.v) delete rulings[card.id]; else rulings[card.id] = b.dataset.v;
+      save(); paint(card); tally();
+    }));
+  });
+  tally();
+
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const due = new Date(2027, 4, 15);
+  const days = Math.round((due - today) / 864e5);
+  document.getElementById('days').textContent = days > 0 ? days : 0;
+
+  const heard = document.getElementById('heard');
+  const term = document.getElementById('meaning-term');
+  const meaning = document.getElementById('meaning');
+  const dts = [...document.querySelectorAll('#dict dt')];
+  const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9$!]+/g, ' ').trim();
+  const keys = dt => dt.dataset.k.split('|').map(norm);
+  const find = q => {
+    q = norm(q);
+    if (!q) return null;
+    return dts.find(dt => keys(dt).includes(q)) || (q.length > 2 ? dts.find(dt => keys(dt).some(k => k.startsWith(q))) : null);
+  };
+  const run = () => {
+    const dt = find(heard.value);
+    if (dt) { term.textContent = dt.querySelector('b').textContent; meaning.textContent = dt.nextElementSibling.textContent; }
+    else if (heard.value.trim()) { term.textContent = 'Not in the dictionary'; meaning.textContent = 'The microphone has outdone itself. Only El Jefe can rule on this one.'; }
+    else { term.textContent = 'Waiting'; meaning.textContent = 'Type a word the microphone heard.'; }
+  };
+  heard.addEventListener('input', run);
+  document.querySelectorAll('[data-try]').forEach(b => b.addEventListener('click', () => { heard.value = b.dataset.try; run(); heard.focus(); }));
+  run();
+
+  const enCards = [...document.querySelectorAll('#en-cards .card')];
+  const enStatus = document.getElementById('en-status');
+  let enActive = 'All', enCur = 0, enBag = [];
+  const enPool = () => enCards.map((c, i) => i).filter(i => enActive === 'All' || enCards[i].dataset.topic === enActive);
+  const enRefill = () => {
+    enBag = enPool().filter(i => i !== enCur);
+    for (let i = enBag.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [enBag[i], enBag[j]] = [enBag[j], enBag[i]]; }
+  };
+  const enShow = i => {
+    enCur = i;
+    const c = enCards[i];
+    document.getElementById('en-topic').textContent = c.dataset.topic;
+    document.getElementById('en-head').textContent = c.querySelector('h3').textContent;
+    document.getElementById('en-punch').textContent = c.querySelector('.txt').textContent;
+    document.getElementById('en-num').textContent = (i + 1) + ' of ' + enCards.length;
+  };
+  document.querySelectorAll('#en-filters button').forEach(b => b.addEventListener('click', () => {
+    enActive = b.dataset.topic;
+    document.querySelectorAll('#en-filters button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    enCards.forEach(c => { c.hidden = !(enActive === 'All' || c.dataset.topic === enActive); });
+    const p = enPool();
+    if (!p.includes(enCur)) enShow(p[0]);
+    enRefill();
+    enStatus.textContent = p.length + ' roasts in ' + (enActive === 'All' ? 'every subject' : enActive) + '.';
+  }));
+  document.getElementById('en-next').addEventListener('click', () => {
+    if (!enBag.length) enRefill();
+    if (enBag.length) enShow(enBag.pop());
+    enStatus.textContent = '';
+  });
+  document.getElementById('en-copy').addEventListener('click', async () => {
+    const c = enCards[enCur];
+    const text = c.querySelector('h3').textContent + '\n' + c.querySelector('.txt').textContent + '\n— El Niño, vikramkedar.com';
+    try { await navigator.clipboard.writeText(text); enStatus.textContent = 'Copied. Use it responsibly.'; }
+    catch (err) { enStatus.textContent = 'Copying is blocked here. Select the text and copy it by hand.'; }
+  });
+  enRefill();
+}
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
