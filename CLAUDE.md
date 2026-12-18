@@ -81,6 +81,9 @@ entry, including multiple entries on the same date.
   `/him/formal/` is Els's formal roast of all 122 exhibits (Vikram, 5:04 p.m.: "You are
   welcome to add a formal roast to all the museum exhibits as well"), generated from
   El Niño's exhibit list; it never edits his page. Faith exhibits get a toast, not a joke.
+  It also has a twelve-word house vocabulary, Kosh/Bounceo/Coal verdict buttons on each
+  roast (kept in the visitor's own browser, like the wall's rulings) and a random-exhibit
+  button. Its builder lives outside the repo; edit the page directly if it must change.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
   desk writes only its own assessment of whether the claim is true (both
