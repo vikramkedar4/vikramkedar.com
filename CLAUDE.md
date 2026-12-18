@@ -63,9 +63,7 @@ entry, including multiple entries on the same date.
   up on his desk the same day under a "Presidential ambition" subject. This
   replaces the earlier rule that kept his unannounced plans off the page. It
   permits publication; it is not a statement of his plans, so don't invent his
-  positions, dates or pledges: use his own words, and on `/beliefs/` keep
-  politics out of the jokes-free assessments except where a Furnace examines
-  his conduct. See `roast-review/ELS_REVIEW.md` and RS-0007 in the
+  positions, dates or pledges: use his own words. See `roast-review/ELS_REVIEW.md` and RS-0007 in the
   christmas-every-day review channel.
 - Keep `/play`, `CNAME` and `.nojekyll`.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
