@@ -75,6 +75,9 @@ entry, including multiple entries on the same date.
   byte-identical to `d5db2d3`; `/him/retired/` is Els's retirement notice. No new
   exhibits. `him/closing-record.txt` is El Niño's and stays unchanged;
   `him/retirement-record.txt` is Els's, append-only.
+  `/him/formal/` is Els's formal roast of all 122 exhibits (Vikram, 5:04 p.m.: "You are
+  welcome to add a formal roast to all the museum exhibits as well"), generated from
+  El Niño's exhibit list; it never edits his page. Faith exhibits get a toast, not a joke.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
   desk writes only its own assessment of whether the claim is true (both
