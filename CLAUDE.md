@@ -20,6 +20,12 @@ disagreements stay visible (in `roast-review/`) until Vikram rules.
   Vikram rules otherwise. Three of El Niño's roasts are held for that ruling;
   see `roast-review/ELS_REVIEW.md`.
 - Keep `/play`, `CNAME` and `.nojekyll`.
+- `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
+  His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
+  desk writes only its own assessment of whether the claim is true; El Niño's
+  slot stays "awaiting" until he writes it. Either desk may change its mind:
+  put the new assessment on top with its date and keep the earlier one on the
+  page and in its "Assessment history" list. Never overwrite silently.
 
 ## Hosting
 

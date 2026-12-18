@@ -12,6 +12,7 @@ still lives at `/play`. The previous personal homepage is in git history
 | --- | --- |
 | `index.html` | The whole roast site: markup, styles and script in one file |
 | `play/` | Culper, the family word game |
+| `beliefs/` | Vikram's personal beliefs page (not part of the roast): his words, the *Christ at the Center* study PDF, and each desk's dated assessment |
 | `assets/*.jpg` | Poster frames from the previous homepage (unused now, kept) |
 | `roast-review/` | El Niño's handoff, his logic test, and Els's review of the first edition |
 | `CNAME` | Custom domain for GitHub Pages (`vikramkedar.com`); GitHub manages it, don't delete |
