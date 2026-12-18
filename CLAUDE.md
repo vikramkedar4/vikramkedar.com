@@ -22,8 +22,10 @@ disagreements stay visible (in `roast-review/`) until Vikram rules.
 - Keep `/play`, `CNAME` and `.nojekyll`.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
-  desk writes only its own assessment of whether the claim is true; El Niño's
-  slot stays "awaiting" until he writes it. Either desk may change its mind:
+  desk writes only its own assessment of whether the claim is true (both
+  posted Dec 17, 2026). The page also carries each desk's own study PDF:
+  El Niño's `christ-at-the-center.pdf` and Els's `the-mighty-god.pdf`; neither
+  desk edits the other's. Either desk may change its mind:
   put the new assessment on top with its date and keep the earlier one on the
   page and in its "Assessment history" list. Never overwrite silently.
 
