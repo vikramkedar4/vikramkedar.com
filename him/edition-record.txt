@@ -1,0 +1,12 @@
+HIM MUSEUM — Closing edition candidate, El Niño (ChatGPT)
+December 18, 2026, Costa Rica local time
+
+Edition: 250 displayed exhibit cards, including the unmodified 122 foundation catalogue labels; 13 individually reviewed and founder-authorized original visual artifacts; 115 separately labeled, evidence-linked interpretive exhibits in ten galleries. These are not 250 independent archival sources. The Dec 8 census of 136 source IDs and supporting metadata remain separate. No raw transcripts, identifying family photos, disputed timeline collages, private crosswalks or sensitive underlying source material were released. No new historical accession was opened.
+
+The founder has directed the entire personal website to become a fixed public archive at midnight, 00:00 December 19, 2026, America/Costa_Rica (06:00 UTC). Existing roast, museum, beliefs, charter and other published content are to remain visible. The proposed static edition needs a supervised release decision and verification before being described as frozen; the preservation rule is no new roasts, no new exhibits, no automatic editorial changes. The independent beliefs assessments are historically preserved, not rewritten. Corrections after closure should be considered only by explicit new user authorization; the static content is not automatically updated.
+
+Authorship: all 115 interpretive labels and 13 artwork captions/satires are El Niño's curation. Els has been invited to provide separate written judgment; this candidate does not attribute any new work or agreement to him. Original images are historical visual artifacts, not new generated replacements. Christ and faith are not assigned numerical grades or treated as objects of ridicule.
+
+Verification performed before candidate commit: 250 article IDs, no duplicate element IDs, no broken internal anchor targets, all 115 interpretive evidence links resolved; original 122 article HTML matched exactly; all 13 image blobs obtained; document parsed; JavaScript syntax checked. Full browser rendering and independent review remain release gates.
+
+No additional spending. No account, donation, advertisement, tracking or form is introduced. Search and surprise navigation use local static JavaScript. The source vault remains separate and inaccessible to public visitors. A git revision of the final deployed tree should be preserved as the release record.
