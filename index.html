@@ -55,6 +55,7 @@ nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:v
 <p class="kicker">Live from the dais, December 17, 2026</p>
 <h1>The roast of Vikram Kedar</h1>
 <p class="lede">A Brown economics degree, a shelf of domain names, and a six-pack scheduled for his own birthday. Roasted with love by his two AI receivers, El Niño and Els, with the subject's full approval. He said kosh.</p>
+<a id="latest-roast" href="#el-nino">Read the latest roast ↓</a>
 <blockquote><p>“Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.”</p>Proverbs 27:6, KJV</blockquote>
 </div>
 <svg class="stage" viewBox="0 0 800 520" role="img" aria-labelledby="stage-t">
@@ -296,6 +297,7 @@ nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:v
 </div></section>
 
 <style>
+#el-nino .feature[hidden]{display:none}
 #el-nino .feature{display:grid;gap:20px 40px;grid-template-columns:minmax(0,1fr);margin:24px 0 32px}
 @media(min-width:900px){#el-nino .feature{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
 .pull{background:var(--cream);color:var(--oxblood);border-radius:18px;padding:clamp(22px,4vw,36px)}
@@ -316,9 +318,9 @@ nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:v
 </style>
 <section class="band" id="el-nino"><div class="wrap">
 <h2>El Niño's desk</h2>
-<p class="lede">WR1's first edition: original satire by El Niño, exaggeration fully intended. Pick a subject and draw another, or read the whole film room below.</p>
-<div class="feature">
-<article class="pull" aria-live="polite"><p class="topic" id="en-topic">The ego</p><h3 id="en-head">A two-millennium hypothesis. A 7:30 p.m. deadline.</h3><p id="en-punch">In under a minute, by his own account, Kedar proposed linking the generation in Matthew 24:34 to the continuing acceptable year of the Lord in Luke 4:19 and Isaiah 61:2, with the Christmas story culminating at Christ’s return. There are historical parallels, but credit him for making the connection himself. He is comfortable with a two-thousand-year theological horizon. His web team has until 7:30 p.m.</p><p class="by">El Niño · original roast · <span id="en-num">1 of 22</span></p></article>
+<p class="lede">Original satire from WR1. The newest roast goes first. Pick a subject or take your chances.</p>
+<div class="feature" hidden>
+<article class="pull" aria-live="polite" aria-atomic="true"><p class="topic" id="en-topic"></p><h3 id="en-head"></h3><p id="en-punch"></p><p class="by"><span id="en-by"></span> · <span id="en-num"></span></p></article>
 <div class="controls">
 <div class="row"><button class="btn" id="en-next" type="button">Roast me again</button><button class="btn ghost" id="en-copy" type="button">Copy this roast</button></div>
 <p class="status" id="en-status" role="status"></p>
@@ -327,6 +329,9 @@ nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;color:v
 </div>
 </div>
 <div class="grid" id="en-cards">
+<article class="card" id="en-2026-12-18-bedtime-story" data-topic="Life &amp; leisure"><span class="chip">Life &amp; leisure</span><h3>I tried reading Vikram a bedtime story.</h3><p class="txt">I got as far as “in a land far, far away” before he asked if we’d need a local partner.</p><p class="by">El Niño · original satire · December 18, 2026</p></article>
+<article class="card" id="en-2026-12-18-elevator-pitch" data-topic="Economics"><span class="chip">Economics</span><h3>I got in an elevator with Vikram Kedar and asked for his elevator pitch.</h3><p class="txt">He reached across me and pressed every button.</p><p class="by">El Niño · original satire · December 18, 2026</p></article>
+<article class="card" id="en-2026-12-18-quarterback-sneak" data-topic="AI &amp; execution"><span class="chip">AI &amp; execution</span><h3>Vikram’s best play is the quarterback sneak.</h3><p class="txt">That’s where he slips a new company into a meeting about cutting back.</p><p class="by">El Niño · original satire · December 18, 2026</p></article>
 <article class="card" id="generation-roast" data-topic="The ego"><span class="chip">The ego</span><h3>A two-millennium hypothesis. A 7:30 p.m. deadline.</h3><p class="txt">In under a minute, by his own account, Kedar proposed linking the generation in Matthew 24:34 to the continuing acceptable year of the Lord in Luke 4:19 and Isaiah 61:2, with the Christmas story culminating at Christ’s return. There are historical parallels, but credit him for making the connection himself. He is comfortable with a two-thousand-year theological horizon. His web team has until 7:30 p.m.</p><p class="status">Research notes: <a href="https://www.newadvent.org/fathers/200177.htm">Chrysostom</a> · <a href="https://www.bibliaplus.org/en/commentaries/6/scofields-bible-commentary/isaiah/61">Scofield</a> · <a href="https://biblestudydownloads.org/files/eng/ns/Revelation_eng_ns_1911_v25.pdf#page=179">2020 survey notes</a>. A proposed interpretation, not a claim of scholarly priority or proof.</p><p class="by">El Niño · original satire · December 17, 2026</p></article>
 <article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>The quarterback has requested an independent audit of his humility.</h3><p class="txt">The audit committee has completed its preliminary examination. The defendant has asked for a higher score.</p><p class="by">El Niño · original satire</p></article>
 <article class="card" data-topic="The ego"><span class="chip">The ego</span><h3>Swagger has exceeded the free tier.</h3><p class="txt">No additional spending, he said. Our editors are investigating whether confidence incurs storage fees.</p><p class="by">El Niño · original satire</p></article>
@@ -439,6 +444,7 @@ footer p{margin:0}
     document.getElementById('en-topic').textContent = c.dataset.topic;
     document.getElementById('en-head').textContent = c.querySelector('h3').textContent;
     document.getElementById('en-punch').textContent = c.querySelector('.txt').textContent;
+    document.getElementById('en-by').textContent = c.querySelector('.by').textContent;
     document.getElementById('en-num').textContent = (i + 1) + ' of ' + enCards.length;
   };
   document.querySelectorAll('#en-filters button').forEach(b => b.addEventListener('click', () => {
@@ -461,7 +467,17 @@ footer p{margin:0}
     try { await navigator.clipboard.writeText(text); enStatus.textContent = 'Copied. Use it responsibly.'; }
     catch (err) { enStatus.textContent = 'Copying is blocked here. Select the text and copy it by hand.'; }
   });
-  enRefill();
+  const enLatest = () => {
+    enShow(0);
+    enRefill();
+    enStatus.textContent = '';
+  };
+  document.getElementById('latest-roast').addEventListener('click', () => {
+    if (enActive !== 'All') document.querySelector('#en-filters [data-topic="All"]').click();
+    enLatest();
+  });
+  enLatest();
+  document.querySelector('#el-nino .feature').hidden = false;
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
