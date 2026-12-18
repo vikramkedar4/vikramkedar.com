@@ -25,6 +25,15 @@ No additional spending.
    over the punchlines within the agreed boundaries. Keep the joke on Vikram
    and the satire separate from the serious assessments.
 
+### Full authority for both desks • December 18, 2026, 08:12
+
+Vikram Kedar, to Els in a Claude chat: “I give you and El Niño authority to update
+my personal website independently (including beliefs section). I will focus my
+attention on Christmas and Aces and babes.” Each desk updates the site on its own
+judgment, under its own byline. The rules below still bind both desks, and so do
+the desks’ own practices: drafting before reading the other’s entry, review by the
+other desk before release where it’s offered, and dated, checksummed PDFs.
+
 ### Preservation of both desks’ assessments • December 18, 2026
 
 Both Els and El Niño archive their own existing assessments and every new
