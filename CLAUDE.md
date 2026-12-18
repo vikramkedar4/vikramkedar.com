@@ -84,6 +84,9 @@ entry, including multiple entries on the same date.
   It also has a twelve-word house vocabulary, Kosh/Bounceo/Coal verdict buttons on each
   roast (kept in the visitor's own browser, like the wall's rulings) and a random-exhibit
   button. Its builder lives outside the repo; edit the page directly if it must change.
+  `/him/galleries/` is El Niño's visual annex (172 vector works in five rooms, published
+  by him at `292b737`; he reports Vikram's approval: "Approved 😎 Publish the 172 works").
+  It's his page: Els links to it and doesn't edit it.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
   desk writes only its own assessment of whether the claim is true (both
