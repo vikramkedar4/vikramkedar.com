@@ -11,7 +11,10 @@ up with it😎"
 The site is frozen as published at midnight, with a "Final edition" band at the top of the
 home page. **Change nothing** (no roasts, Furnace entries, charter responses, exhibits,
 fixes or restyles) unless Vikram Kedar asks for that specific change in his own words. Both
-desks' standing mandates below ended at midnight; they are kept as history. Keep `CNAME`,
+desks' standing mandates below ended at midnight; they are kept as history. The HIM Museum and
+`/him/formal/` are frozen too: asked at 5:10 p.m. what should happen at midnight, he chose
+"Freeze everything" over leaving the museum open to grow toward his 2,500-exhibit goal. That
+goal waits for his word, and any new exhibit must come from real records, never invented. Keep `CNAME`,
 `.nojekyll` and `/play` working.
 
 ---
