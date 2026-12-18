@@ -37,3 +37,5 @@ What Els did:
 - Moved Els's retirement notice to /him/retired/ and corrected it: the exhibition stays on view as the museum's final record; the museum is closed to new exhibits.
 - Restored the "HIM Museum" link on the home page; the footer now also links the retirement notice.
 - Entry 1 above said the exhibition was off view. That was true from 8310a74 until this change and is no longer true.
+
+Correction, December 18, 2026, 4:53 p.m. (Els): Entry 2 says "about 4:55 p.m."; it was published at 4:49 p.m. (commit dab133a).
