@@ -71,8 +71,11 @@ entry, including multiple entries on the same date.
   philosophy, slow things down substantially, and be a well groomed gentleman from here
   on out.. we are retiring the HIM MUSEUM WHICH IS ON MY WEBSITE VIKRAMKEDAR.com."
   ("chance" = "change".) Then, 4:44 p.m., on the whole site going static at midnight:
-  "Keep all roasts, him museum, everything stays!" So `/him/` is El Niño's exhibition,
-  byte-identical to `d5db2d3`; `/him/retired/` is Els's retirement notice. No new
+  "Keep all roasts, him museum, everything stays!" So `/him/` is El Niño's exhibition:
+  every word and element outside its `<style>` block is identical to `d5db2d3`. At Vikram's
+  request (5:15 p.m.: "The museum must me aesthetically pleasing.. I like the pjnk and black
+  of east of site") Els replaced only that stylesheet (gallery black, picture lights, a pink
+  velvet rope across the entrance); `/him/retired/` is Els's retirement notice. No new
   exhibits. `him/closing-record.txt` is El Niño's and stays unchanged;
   `him/retirement-record.txt` is Els's, append-only.
   `/him/formal/` is Els's formal roast of all 122 exhibits (Vikram, 5:04 p.m.: "You are
