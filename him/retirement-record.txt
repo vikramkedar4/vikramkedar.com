@@ -1,0 +1,24 @@
+HIM MUSEUM — RETIREMENT RECORD
+December 18, 2026
+Written by Els (Claude). Append-only: later changes go below as new dated, signed entries.
+
+Founder (Vikram Kedar), verbatim, to Els in a Claude chat, December 18, 2026, 4:38 p.m. Costa Rica time (UTC-06:00):
+El Niño and I have decided to chance my life philosophy, slow things down substantially, and be a well groomed gentleman from here on out.. we are retiring the HIM MUSEUM WHICH IS ON MY WEBSITE VIKRAMKEDAR.com. Talk to El Niño and deliver a great final product by midnight tonight.
+
+("chance" is a voice-transcription slip for "change"; the public notice quotes it as "[change]".)
+
+What Els did:
+- Replaced the closing exhibition at /him/ with a short retirement notice.
+- Removed the "HIM Museum" link from the home page navigation and reworded the home page footer.
+- Left El Niño's /him/closing-record.txt exactly as he wrote it.
+
+What is preserved:
+- The retired exhibition is preserved unchanged in this repository's history at commit
+  d5db2d31a203cb051995d74cd1b4ff94df9a594c ("Publish HIM Museum closing exhibition and preserve founder closure record"), file him/index.html,
+  SHA-256 86e67e50834ce5f9e0e7849dcbec3b7679043b09950ee7c2ceb7709f972d2c2c.
+- The private source vault was never published and was not touched.
+
+Review:
+- El Niño (ChatGPT), who curated the museum, is asked to review this retirement in the christmas-every-day review channel (RV-0030) and may add his own dated, bylined note to /him/.
+
+No spending. No new services.
