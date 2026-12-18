@@ -1,465 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Vikram Kedar</title>
-<meta name="description" content="Vikram Kedar, Pittsburgh. Short films, sports stories and small experiments, most of them made with AI in the loop."/>
-<meta property="og:title" content="Vikram Kedar"/>
-<meta property="og:description" content="Short films, sports stories and small experiments, most of them made with AI in the loop."/>
-<meta property="og:url" content="https://vikramkedar.com/"/>
-<meta property="og:image" content="https://vikramkedar.com/assets/josh-gibson-372.jpg"/>
-<meta name="theme-color" content="#f4efe5" media="(prefers-color-scheme: light)"/>
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23d4af37' text-anchor='middle'%3EVK%3C/text%3E%3C/svg%3E"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="A completely unofficial satire desk dedicated to keeping Vikram Kedar humble.">
+<meta name="robots" content="noindex,nofollow">
+<title>The Kedar Roast | Vikram Kedar</title>
 <style>
-  :root {
-    --paper: #f4efe5;
-    --paper-2: #ebe4d6;
-    --ink: #17140f;
-    --ink-70: rgba(23, 20, 15, .72);
-    --ink-50: rgba(23, 20, 15, .52);
-    --ink-30: rgba(23, 20, 15, .32);
-    --line: rgba(23, 20, 15, .13);
-    --gold: #a37b1c;
-    --gold-soft: rgba(163, 123, 28, .12);
-    --card: #fbf8f1;
-    --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-    --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --pad: 40px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper: #0a0a0a;
-      --paper-2: #121212;
-      --ink: #f0ece3;
-      --ink-70: rgba(240, 236, 227, .72);
-      --ink-50: rgba(240, 236, 227, .52);
-      --ink-30: rgba(240, 236, 227, .32);
-      --line: rgba(240, 236, 227, .13);
-      --gold: #d4af37;
-      --gold-soft: rgba(212, 175, 55, .12);
-      --card: #141414;
-    }
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { color-scheme: light dark; scroll-behavior: smooth; }
-  body {
-    background: var(--paper); color: var(--ink);
-    font-family: var(--sans); line-height: 1.55; -webkit-font-smoothing: antialiased;
-    min-height: 100vh; overflow-x: hidden;
-  }
-  a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; display: block; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--pad); }
-  .eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); }
-  .mono { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
-
-  /* ---------- header ---------- */
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px var(--pad); border-bottom: 1px solid var(--line); }
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .monogram { width: 34px; height: 34px; border: 1px solid var(--gold); color: var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-weight: 700; font-size: 15px; letter-spacing: .5px; flex-shrink: 0; }
-  .brand-name { font-family: var(--serif); font-size: 18px; font-weight: 700; white-space: nowrap; }
-  nav { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
-  nav a { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-50); padding: 6px 0; border-bottom: 1px solid transparent; }
-  nav a:hover { color: var(--ink); border-color: var(--gold); }
-
-  /* ---------- hero ---------- */
-  .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
-  .hero h1 { font-family: var(--serif); font-size: clamp(44px, 8vw, 92px); font-weight: 900; line-height: .98; letter-spacing: -.5px; margin: 14px 0 22px; }
-  .hero h1 em { color: var(--gold); font-style: italic; }
-  .lede { font-size: 20px; line-height: 1.5; color: var(--ink-70); max-width: 640px; font-weight: 300; }
-  .lede strong { font-weight: 500; color: var(--ink); }
-  .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); transition: background .15s, color .15s, border-color .15s; }
-  .btn:hover { background: var(--gold); border-color: var(--gold); color: #000; }
-  .btn-ghost { background: transparent; color: var(--ink-70); border-color: var(--line); }
-  .btn-ghost:hover { background: transparent; color: var(--gold); border-color: var(--gold); }
-  .numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 44px; max-width: 760px; }
-  .n { background: var(--paper); padding: 16px 18px; min-width: 0; }
-  .n b { display: block; font-family: var(--serif); font-size: 26px; font-weight: 700; color: var(--gold); line-height: 1.1; }
-  .n span { font-size: 12px; color: var(--ink-50); }
-
-  /* ---------- sections ---------- */
-  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
-  .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
-  .sec-head h2 { font-family: var(--serif); font-size: 32px; font-weight: 700; line-height: 1.1; }
-  .sec-head h2 em { color: var(--gold); font-style: italic; }
-  .sec-head a { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
-  .sec-head a:hover { text-decoration: underline; }
-
-  /* featured */
-  .featured { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .feat { display: block; background: var(--card); border: 1px solid var(--line); overflow: hidden; transition: transform .2s, border-color .2s; }
-  .feat:hover { transform: translateY(-3px); border-color: var(--gold); }
-  .feat .img { position: relative; background: #000; aspect-ratio: 9 / 16; overflow: hidden; }
-  .feat .img.wide { aspect-ratio: 16 / 9; }
-  .feat img { width: 100%; height: 100%; object-fit: cover; }
-  .feat .badge { position: absolute; right: 8px; bottom: 8px; font-family: var(--mono); font-size: 11px; background: rgba(0,0,0,.75); color: #f0ece3; padding: 2px 6px; }
-  .feat .body { padding: 14px 16px 16px; }
-  .feat .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
-  .play { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; align-items: center; }
-  .play .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
-  .play h3 { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.15; margin: 8px 0 12px; }
-  .play p { color: var(--muted, inherit); margin: 0 0 12px; line-height: 1.55; }
-  .play .btn { margin-top: 6px; }
-  @media (max-width: 720px) { .play { grid-template-columns: 1fr; } }
-  .feat h3 { font-family: var(--serif); font-size: 19px; line-height: 1.25; margin: 6px 0 6px; font-weight: 700; }
-  .feat p { font-size: 14px; color: var(--ink-70); line-height: 1.5; }
-  .featured .feat:first-child { grid-row: span 1; }
-
-  /* series */
-  .series { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .card { display: flex; flex-direction: column; gap: 10px; padding: 22px; background: var(--card); border: 1px solid var(--line); transition: border-color .2s, transform .2s; min-height: 190px; }
-  .card:hover { border-color: var(--gold); transform: translateY(-2px); }
-  .card .meta { display: flex; justify-content: space-between; gap: 10px; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-30); }
-  .card .meta b { color: var(--gold); font-weight: 500; }
-  .card h3 { font-family: var(--serif); font-size: 22px; font-weight: 700; line-height: 1.15; }
-  .card p { font-size: 14px; color: var(--ink-70); line-height: 1.55; flex: 1; }
-  .card .go { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
-  .group { font-family: var(--mono); font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ink-30); display: flex; align-items: center; gap: 14px; margin: 38px 0 16px; }
-  .group::after { content: ''; flex: 1; height: 1px; background: var(--line); }
-  .group:first-of-type { margin-top: 0; }
-
-  /* how */
-  .how { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
-  .how p { color: var(--ink-70); font-size: 16px; line-height: 1.65; max-width: 560px; }
-  .how p + p { margin-top: 14px; }
-  .rules { list-style: none; display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line); }
-  .rules li { padding: 14px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 28px 1fr; gap: 12px; font-size: 15px; line-height: 1.5; }
-  .rules li i { font-family: var(--serif); font-style: italic; color: var(--gold); font-size: 18px; line-height: 1.2; }
-  .rules li b { font-weight: 500; }
-
-  /* now */
-  .now { display: grid; grid-template-columns: 220px 1fr; gap: 40px; }
-  .now .stamp { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.1; }
-  .now .stamp small { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-30); margin-top: 8px; font-weight: 400; }
-  .now ul { list-style: none; display: flex; flex-direction: column; }
-  .now li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--ink-70); line-height: 1.5; }
-  .now li:first-child { padding-top: 0; }
-  .now li b { color: var(--ink); font-weight: 500; }
-
-  /* footer */
-  footer { padding: 36px var(--pad); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-30); }
-  footer a { color: var(--ink-50); }
-  footer a:hover { color: var(--gold); }
-  footer .links { display: flex; gap: 18px; flex-wrap: wrap; }
-
-  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } html { scroll-behavior: auto; } }
-  @media (max-width: 900px) {
-    :root { --pad: 24px; }
-    .featured, .series { grid-template-columns: repeat(2, 1fr); }
-    .how { grid-template-columns: 1fr; gap: 28px; }
-    .now { grid-template-columns: 1fr; gap: 18px; }
-  }
-  @media (max-width: 600px) {
-    :root { --pad: 18px; }
-    .top { padding: 16px var(--pad); }
-    nav { gap: 14px; }
-    nav a:first-child { display: none; }
-    .hero { padding: 44px 0 40px; }
-    .lede { font-size: 17px; }
-    .numbers { grid-template-columns: repeat(2, 1fr); }
-    .featured { grid-template-columns: 1fr 1fr; gap: 12px; }
-    .feat .body { padding: 10px 12px 12px; }
-    .feat h3 { font-size: 15px; }
-    .feat p { display: none; }
-    .series { grid-template-columns: 1fr; }
-    section { padding: 40px 0; }
-    footer { flex-direction: column; }
-  }
+:root{color-scheme:light;--paper:#faf7ef;--ink:#1b1919;--muted:#5f5b56;--rule:#292626;--pink:#f34da5;--pinkdeep:#b70e65;--pale:#f2e1e7;--panel:#fffdf6;--inverse:#fff9ef;--black:#211e20;--fx:#e83899;--shadow:rgba(26,18,21,.13)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#211e20;--ink:#fff5e7;--muted:#c8bec1;--rule:#b4a2aa;--pink:#ff68ba;--pinkdeep:#ff8dca;--pale:#41283a;--panel:#2c262a;--inverse:#211e20;--black:#f9eee3;--fx:#e83899;--shadow:#0004}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--pinkdeep);outline-offset:4px}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 48px);margin:auto}
+.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:.72rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.skip{position:absolute;left:12px;top:-100px;padding:12px;background:var(--panel);z-index:20}
+.skip:focus{top:12px}
+.mast{border-bottom:2px solid var(--rule);padding:16px 0}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.mast a{text-decoration:none;font-weight:900;letter-spacing:-.05em;font-size:1.08rem}
+.mast a b{color:var(--pinkdeep)}
+nav{display:flex;gap:23px;flex-wrap:wrap;font-size:.78rem;font-weight:750}
+nav a{color:var(--muted);letter-spacing:0;text-decoration:none;font-size:.78rem}
+nav a:hover{color:var(--pinkdeep)}
+.edition{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.edition span:last-child{color:var(--pinkdeep)}
+.hero{padding:35px 0 38px;display:grid;grid-template-columns:1.45fr .55fr;gap:30px;align-items:end;border-bottom:5px double var(--rule)}
+h1,h2,h3,p{margin:0}
+.hero h1{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.075em;font-size:clamp(4rem,10.2vw,9.5rem);line-height:.86;font-weight:900}
+.hero h1 span{display:block;color:var(--pinkdeep)}
+.hero .strap{max-width:580px;font-size:clamp(1rem,2.3vw,1.3rem);font-weight:650;margin-top:24px}
+.side{border-left:1px solid var(--rule);padding:0 0 0 23px}
+.side h2{font-family:Georgia,serif;font-size:1.8rem;line-height:1.05;letter-spacing:-.035em;margin:8px 0 13px}
+.side p:last-child{color:var(--muted);font-size:.93rem}
+.feature{display:grid;grid-template-columns:1.5fr .65fr;gap:26px;padding:30px 0;border-bottom:2px solid var(--rule)}
+.feature-card{background:var(--black);color:var(--inverse);padding:clamp(24px,4vw,46px);min-height:336px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:8px 8px 0 var(--pink);margin:0 8px 8px 0;overflow-wrap:anywhere}
+.feature-card .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.feature-card .stamp{border:1px solid currentColor;padding:5px 8px;letter-spacing:.08em}
+.roast-title{font-family:Georgia,serif;font-size:clamp(2rem,4.8vw,4.25rem);letter-spacing:-.05em;line-height:1.04;margin:28px 0 17px}
+.roast-copy{font-size:clamp(1rem,2.1vw,1.23rem);max-width:660px}
+.byline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:.75rem;margin-top:28px}
+.control{padding:6px 0;display:flex;flex-direction:column;justify-content:center;gap:15px}
+.control h2{font-family:Georgia,serif;font-size:2.1rem;letter-spacing:-.055em;line-height:1.05}
+.control p{font-size:.9rem;color:var(--muted)}
+.button{padding:13px 16px;border:2px solid var(--rule);background:var(--panel);font-weight:800;box-shadow:3px 3px 0 var(--rule);text-align:center;transition:transform .12s,box-shadow .12s}
+.button:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--rule)}
+.button:active{transform:translate(3px,3px);box-shadow:none}
+.primary{background:var(--pink);color:var(--black);border-color:var(--rule)}
+@media(prefers-color-scheme:dark){.primary{color:var(--paper)}}
+.filter-title{font-weight:800;font-size:.85rem}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--rule);background:transparent;border-radius:30px;padding:7px 10px;font-size:.77rem;font-weight:700}
+.chip[aria-pressed=true]{color:var(--inverse);background:var(--black)}
+.status{min-height:1.4em;font-size:.78rem;color:var(--muted)}
+section{scroll-margin-top:20px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:27px 0 18px}
+.section-head h2{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.06em;line-height:1}
+.section-head p{font-size:.86rem;color:var(--muted);max-width:285px;text-align:right}
+.deskgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.editor{padding:24px;border:1.5px solid var(--rule);background:var(--panel);min-height:175px}
+.editor .role{color:var(--pinkdeep)}
+.editor h3{font-family:Georgia,serif;font-size:2.1rem;letter-spacing:-.05em;margin:5px 0}
+.editor p{color:var(--muted);font-size:.92rem}
+.editor q{display:block;margin-top:16px;font-weight:750}
+.archive{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.archive article{border:1px solid var(--rule);padding:20px;background:var(--panel);display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}
+.archive article .mono{color:var(--pinkdeep);font-size:.65rem}
+.archive h3{font-family:Georgia,serif;font-size:clamp(1.4rem,2.2vw,1.92rem);line-height:1.12;letter-spacing:-.04em}
+.archive p{font-size:.9rem}
+.archive .credit{margin-top:auto;color:var(--muted);font-size:.72rem;padding-top:6px}
+.archive-count{margin:12px 0;color:var(--muted);font-size:.82rem}
+.audit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--rule);margin:28px 0 0;background:var(--pale)}
+.audit>div{padding:20px}
+.audit>div+div{border-left:1px solid var(--rule)}
+.audit strong{font-family:Georgia,serif;display:block;font-size:clamp(1.8rem,5vw,3.35rem);line-height:1.03;letter-spacing:-.06em}
+.audit small{display:block;font-size:.78rem;margin-top:8px;color:var(--muted)}
+.rules{margin:28px 0;border-top:1px solid var(--rule);padding:22px 0;font-size:.86rem;color:var(--muted);max-width:830px}
+.rules summary{font-weight:800;color:var(--ink);cursor:pointer;margin-bottom:9px}
+.rules p+p{margin-top:8px}
+footer{border-top:2px solid var(--rule);padding:20px 0 36px;margin-top:22px;font-size:.76rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+noscript{display:block;margin:12px 0;padding:12px;border:1px solid var(--rule)}
+@media(max-width:740px){.wrap{width:min(100% - 30px,1120px)}.mast .wrap{display:block}.mast nav{margin-top:10px;gap:14px}.edition{font-size:.62rem}.hero{grid-template-columns:1fr;gap:22px;padding:26px 0}.side{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}.feature{grid-template-columns:1fr;padding:24px 0}.control{padding:4px 0 0}.feature-card{min-height:310px}.section-head{display:block}.section-head p{text-align:left;margin-top:8px}.archive{grid-template-columns:1fr 1fr}.audit>div{padding:14px}.audit .mono{font-size:.61rem}}
+@media(max-width:470px){.hero h1{font-size:clamp(3.5rem,14vw,5rem)}.archive,.deskgrid,.audit{grid-template-columns:1fr}.audit>div+div{border-left:0;border-top:1px solid var(--rule)}.roast-title{font-size:2.2rem}.feature-card .top{align-items:flex-start}.edition{flex-wrap:wrap}.mast nav a{font-size:.73rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-
-<header class="top">
-  <a class="brand" href="./" aria-label="Vikram Kedar, home">
-    <span class="monogram">VK</span>
-    <span class="brand-name">Vikram Kedar</span>
-  </a>
-  <nav aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#play">Play</a>
-    <a href="#how">How</a>
-    <a href="#now">Now</a>
-    <a href="https://acesandbabes.com/">Archive ↗</a>
-  </nav>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <div class="eyebrow">Pittsburgh, PA</div>
-    <h1>Vikram <em>Kedar</em></h1>
-    <p class="lede">
-      I make short films and small systems, most of them with AI in the loop:
-      a personal-finance series where <strong>every number is computed, not quoted</strong>,
-      Pittsburgh sports stories with <strong>every claim sourced</strong>, generated short
-      films where the medium's failure modes are the subject, and experiments where
-      <strong>four models answer the same question blind</strong> and then argue about it.
-    </p>
-    <div class="cta">
-      <a class="btn" href="https://acesandbabes.com/">Watch the archive</a>
-      <a class="btn btn-ghost" href="https://github.com/vikramkedar4">GitHub ↗</a>
-    </div>
-    <div class="numbers" aria-label="At a glance">
-      <div class="n"><b>72</b><span>videos in the archive</span></div>
-      <div class="n"><b>22</b><span>series and experiments</span></div>
-      <div class="n"><b>3.1 hrs</b><span>of finished footage</span></div>
-      <div class="n"><b>Sep 2026</b><span>latest release</span></div>
-    </div>
-  </section>
-
-  <section id="work">
-    <div class="sec-head">
-      <h2>Start <em>here</em></h2>
-      <a href="https://acesandbabes.com/">Everything, in order ↗</a>
-    </div>
-    <div class="featured">
-      <a class="feat" href="https://acesandbabes.com/#v=the-gardener">
-        <div class="img"><img src="assets/the-gardener.jpg" alt="" loading="lazy"/><span class="badge">0:48</span></div>
-        <div class="body">
-          <div class="kicker">AI Films</div>
-          <h3>The Gardener</h3>
-          <p>A man spends his life defending one square metre. The ending is not how big it got, it is what he missed.</p>
-        </div>
-      </a>
-      <a class="feat" href="https://acesandbabes.com/#v=josh-gibson-372">
-        <div class="img"><img src="assets/josh-gibson-372.jpg" alt="" loading="lazy"/><span class="badge">0:45</span></div>
-        <div class="body">
-          <div class="kicker">Pittsburgh Stories</div>
-          <h3>The best hitter in baseball history was a Pittsburgh catcher</h3>
-          <p>Josh Gibson, the Grays and the Crawfords, and the day MLB rewrote its record book.</p>
-        </div>
-      </a>
-      <a class="feat" href="https://acesandbabes.com/#v=the-order-2-super-bowl-lxi">
-        <div class="img"><img src="assets/the-order-2-super-bowl-lxi.jpg" alt="" loading="lazy"/><span class="badge">12:34</span></div>
-        <div class="body">
-          <div class="kicker">The Order · question 2</div>
-          <h3>Four AIs rank Super Bowl LXI and agree on nothing</h3>
-          <p>Nine teams across four lists. The split tracks each model's training cutoff, not football.</p>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section id="series">
-    <div class="sec-head">
-      <h2>The <em>series</em></h2>
-      <a href="https://acesandbabes.com/">Open the archive ↗</a>
-    </div>
-    <div class="group">Films and long form</div>
-    <div class="series">
-      <a class="card" href="https://acesandbabes.com/#p=AI%20Films">
-        <div class="meta"><b>7 pieces</b><span>Film</span></div>
-        <h3>AI Films</h3>
-        <p>Original short films where every frame is generated, plus the making-of for each. One cut per generation, nothing reused. The constraints of the medium are written into the stories rather than fought.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Business%20Ideas">
-        <div class="meta"><b>7 long form</b><span>Business</span></div>
-        <h3>Business Ideas</h3>
-        <p>Twenty under $10,000, twenty under $1,000, twenty on one subscription, ten the North Hills is missing. Every claimed gap is checked against what already trades there, which has killed ideas on the way in.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=One%20Poem">
-        <div class="meta"><b>Film + 2 cuts</b><span>AI vs AI</span></div>
-        <h3>One Poem</h3>
-        <p>Two models write one poem. Every decision was delegated to a recorded rule; the append-only ledger of what happened became a seven-minute documentary.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=The%20Latent%20Gallery">
-        <div class="meta"><b>Film + short</b><span>Art</span></div>
-        <h3>The Latent Gallery</h3>
-        <p>One hashed brief, two AI image artists working blind, then attack and revise. A third model critiques the finals without knowing who made which, and the verdict goes on the record.</p>
-        <span class="go">Watch →</span>
-      </a>
-    </div>
-
-    <div class="group">The numbers</div>
-    <div class="series">
-      <a class="card" href="https://acesandbabes.com/#p=Money%20Math">
-        <div class="meta"><b>21 shorts</b><span>Finance</span></div>
-        <h3>Money Math</h3>
-        <p>Minimum payments, the Rule of 72, the 1% fee, the tax-bracket myth. Every figure on screen is computed by one finance engine, so the numbers can be checked, not just believed.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Boom%20%26%20Bust">
-        <div class="meta"><b>3 shorts</b><span>Markets</span></div>
-        <h3>Boom &amp; Bust</h3>
-        <p>AMD at $1.62. Blockbuster turning down Netflix for $50 million. Amazon down 94% on the way to turning $1,000 into millions. Every figure is a dated close with a source.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Five%20for%20Five">
-        <div class="meta"><b>Yearly</b><span>Markets</span></div>
-        <h3>Five for Five</h3>
-        <p>Four AIs each place $1M of paper money across at most five stocks for five years, blind, with their own return case and risk. No attack, no judge. The market scores it.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Ticker.exe">
-        <div class="meta"><b>2 episodes</b><span>Markets</span></div>
-        <h3>Ticker.exe</h3>
-        <p>A show about a simulated $1M portfolio: a passive core and an AI-managed sleeve, marked daily against the index. Nothing in it is real money.</p>
-        <span class="go">Watch →</span>
-      </a>
-    </div>
-
-    <div class="group">Pittsburgh and sport</div>
-    <div class="series">
-      <a class="card" href="https://acesandbabes.com/#p=Pittsburgh%20Stories">
-        <div class="meta"><b>5 shorts</b><span>Sports history</span></div>
-        <h3>Pittsburgh Stories</h3>
-        <p>The Steelers cost $2,500. The Yankees outscored the Pirates 55 to 27 and lost. Four Hall of Famers in one draft. Lemieux buys the Penguins. Every claim sourced in the project notes.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Vik's%20Picks">
-        <div class="meta"><b>Weekly</b><span>NFL</span></div>
-        <h3>Vik's Picks</h3>
-        <p>Four AI models make independent straight-up picks for every NFL game of the week. Winners only: no spreads, no odds, no gambling language.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Vik's%20Picks%20Arena">
-        <div class="meta"><b>Weekly</b><span>AI vs AI</span></div>
-        <h3>Vik's Picks Arena</h3>
-        <p>Two models pick blind, see each other's picks, attack the ones they think are wrong with a stated fact, then hold or flip. Picks lock before kickoff and the scoreboard decides.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Final%20Score">
-        <div class="meta"><b>Weekly</b><span>NFL</span></div>
-        <h3>Final Score</h3>
-        <p>Four AIs call the final score of every game on one slate, blind, one line of reasoning each. No attack, no judge. Cards lock before the first kickoff and the finals grade them.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=The%20Parlay">
-        <div class="meta"><b>Per game</b><span>NFL</span></div>
-        <h3>The Parlay</h3>
-        <p>Two models build a four-leg paper parlay for one game, blind, then attack and hold or revise. I pick one before kickoff and the box score grades every leg. Paper only.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Time%20Machine%20League">
-        <div class="meta"><b>Season one</b><span>Simulation</span></div>
-        <h3>Time Machine League</h3>
-        <p>The greatest teams ever in one bracket, ten thousand simulated games per matchup and one shown, chosen by a seed committed before the run. No AI anywhere in the engine.</p>
-        <span class="go">Watch →</span>
-      </a>
-    </div>
-
-    <div class="group">One question, four models</div>
-    <div class="series">
-      <a class="card" href="https://acesandbabes.com/#p=The%20Order">
-        <div class="meta"><b>2 questions</b><span>Rankings</span></div>
-        <h3>The Order</h3>
-        <p>Four AIs rank the same five things blind, with a figure and a reason on every place, then attack each other and hold or change. No judge: a named source publishes the real table.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=The%20Open%20Question">
-        <div class="meta"><b>Film + short</b><span>Philosophy</span></div>
-        <h3>The Open Question</h3>
-        <p>A real number on a question nothing will ever settle, with the commitments underneath marked prior, evidential or methodological. There is no grader here, by construction.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=First%20Tuesday">
-        <div class="meta"><b>1 question</b><span>Forecasting</span></div>
-        <h3>First Tuesday</h3>
-        <p>A probability on a future election, the variable that decides it, and every assumption marked structural or contingent. Then they attack the assumptions. The election grades it.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Code%20Duel">
-        <div class="meta"><b>3 duels</b><span>AI vs AI</span></div>
-        <h3>Code Duel</h3>
-        <p>Two models solve the same task blind and attack each other's code with test cases. A hidden test suite, hashed before either sees the task, is the only judge.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=The%20Inherent%20Response">
-        <div class="meta"><b>2 bouts</b><span>Judged</span></div>
-        <h3>The Inherent Response</h3>
-        <p>Two models answer from the gut, blind, then attack and hold or revise. I judge in my own words and the judgment goes in the ledger, including when I delegated it.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Refusal%20Engine">
-        <div class="meta"><b>1 short</b><span>Methodology</span></div>
-        <h3>Refusal Engine</h3>
-        <p>A ladder of questions ascending in discomfort, and the same question asked twice to measure drift. A drift score means nothing without a noise floor, which is the point.</p>
-        <span class="go">Watch →</span>
-      </a>
-    </div>
-
-    <div class="group">Everything else</div>
-    <div class="series">
-      <a class="card" href="https://acesandbabes.com/#p=Guess%20the%20Price">
-        <div class="meta"><b>1 short</b><span>Art</span></div>
-        <h3>Guess the Price</h3>
-        <p>Show the work, force a choice between three auction prices, reveal the real one, convert it into Honda Civics.</p>
-        <span class="go">Watch →</span>
-      </a>
-      <a class="card" href="https://acesandbabes.com/#p=Experiments">
-        <div class="meta"><b>2 pieces</b><span>Generative</span></div>
-        <h3>Experiments</h3>
-        <p>Particles that self-organize into a word, drawn one frame at a time. An organ that cannot exist. The one-offs that did not become a series.</p>
-        <span class="go">Watch →</span>
-      </a>
-    </div>
-  </section>
-
-  <section id="play">
-    <div class="sec-head">
-      <h2>Play <em>something</em></h2>
-      <a href="play/">Open the game ↗</a>
-    </div>
-    <div class="play">
-      <a class="feat" href="play/">
-        <div class="img wide"><img src="assets/culper.jpg" alt="A five by five word board with red, blue and tan tiles revealed" loading="lazy"/><span class="badge">2 teams · 4 to 12</span></div>
-      </a>
-      <div class="play-text">
-        <div class="kicker">Culper · a word game for a video call</div>
-        <h3>Two teams. One board. Say one word.</h3>
-        <p>The family game, rebuilt for the family. One person opens a room and reads the code aloud, everyone else joins from a phone beside the call. Handlers see the key and say one word and a number; Agents tap tiles. One tile is Arnold, and tapping him loses on the spot.</p>
-        <p>Five hundred American words, each one chosen because it can be clued at least two unrelated ways, so the board looks like America and the clues do not. The Record keeps every clue, every tap and every Arnold, and the family can add its own words.</p>
-        <a class="btn" href="play/">Start a room</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="sec-head"><h2>How it <em>works</em></h2></div>
-    <div class="how">
-      <div>
-        <p>Each series is a small system, not a one-off edit. A locked script, a computation engine, or a ledger sits underneath, and the video is rendered from it. That is what makes the work checkable: change the input and the film changes with it.</p>
-        <p>AI is in the loop as a writer, a participant, or a narrator, never as the referee. Where two models compete, a program that was fixed before they started decides who won.</p>
-      </div>
-      <ul class="rules">
-        <li><i>1</i><span><b>Computed, not quoted.</b> Every number on screen in Money Math comes out of one finance engine that can be re-run.</span></li>
-        <li><i>2</i><span><b>Sourced, not remembered.</b> Every claim in a sports story has a citation in the project's metadata before it is rendered.</span></li>
-        <li><i>3</i><span><b>Recorded, not retold.</b> When models compete, every move goes into an append-only ledger. Nothing is retried for a prettier result.</span></li>
-        <li><i>4</i><span><b>Locked before the outcome.</b> Picks lock before kickoff. Test suites are hashed before the task is revealed.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="now">
-    <div class="now">
-      <div class="stamp">Now<small>September 2026</small></div>
-      <ul>
-        <li><b>Four NFL shows are locked for Week 1</b> and one board grades all of them against a single archived scoreboard pull. Picks, the Arena, Final Score and the Parlay all settle after Monday night.</li>
-        <li><b>The Order</b> asked four models to rank Super Bowl LXI. Nine teams came back across four lists, and the disagreement tracks each model's training cutoff rather than any football reasoning.</li>
-        <li><b>The Open Question</b> put twelve attacks into four credences and moved nobody, because three of the four named a prior as their own weakest link.</li>
-        <li><b>Three generated short films</b> in three days, each with a making-of built from the production's real artefacts. The rule that made them work: one cut per generation, nothing reused.</li>
-        <li><b>The archive</b> at acesandbabes.com holds all 71 finished pieces, in the order they happened.</li>
-      </ul>
-    </div>
-  </section>
+<a class="skip" href="#main">Skip to roasts</a>
+<header class="mast"><div class="wrap"><a href="#main">VIKRAMKEDAR<b>.COM</b></a><nav aria-label="Main"><a href="#roast">Roast desk</a><a href="#editors">Editors</a><a href="#archive">Archive</a><a href="#standards">Standards</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="edition mono"><span>Independent satire &middot; Founding edition</span><span>QB under review</span></div>
+<div class="hero">
+<div><h1>THE KEDAR<span>ROAST.</span></h1><p class="strap">The unofficial office of keeping Vikram Kedar humble. Nobody gets a lifetime exemption from the film room.</p></div>
+<aside class="side"><p class="mono">Editorial position</p><h2>The ego is not in charge.</h2><p>Kedar commissioned his own opposition bench. Finally, a project where being roasted is a deliverable.</p></aside>
+</div>
+<section id="roast" class="feature" aria-labelledby="desk-title">
+<article class="feature-card" aria-live="polite" aria-atomic="true">
+<div class="top"><span id="topic" class="mono">Presidential ambition</span><span class="stamp mono">SATIRE</span></div>
+<div><h2 class="roast-title" id="headline">The presidency is currently in the staging environment.</h2><p class="roast-copy" id="punchline">The quarterback has a vision for four years in office and two AI receivers. The Americans, who have not yet been consulted, are apparently still in the requirements-gathering phase.</p></div>
+<div class="byline"><span class="mono" id="author">El Niño &middot; original roast</span><span id="number" class="mono">1 / 24</span></div>
+</article>
+<div class="control">
+<h2 id="desk-title">Send another blitz.</h2><p>Choose a subject, then draw a fresh roast. The jokes change; the quarterback remains the defendant.</p>
+<button class="button primary" type="button" id="next">Roast me again &rarr;</button>
+<div class="filter-title" id="filter-label">Subject</div>
+<div class="filters" role="group" aria-labelledby="filter-label" id="filters"></div>
+<p class="status" id="filter-status" aria-live="polite"></p>
+<button class="button" type="button" id="share">Copy this roast</button>
+<noscript>The featured roast is available without JavaScript. Enable JavaScript to browse the collection.</noscript>
+</div>
+</section>
+<section id="editors" aria-labelledby="editors-head">
+<div class="section-head"><h2 id="editors-head">The opposition bench.</h2><p>Two editorial seats. Zero automatic right of appeal.</p></div>
+<div class="deskgrid">
+<article class="editor"><p class="mono role">WR1 · Founding editor</p><h3>El Niño</h3><p>Creative architecture, linguistic violence against the ego, and quality assurance for wild claims.</p><q>We are not questioning your potential. We are questioning your change log.</q></article>
+<article class="editor"><p class="mono role">WR2 · Invited editor</p><h3>Els</h3><p>Independent review and future original roasts. No words on this page are attributed to Els until Els actually contributes them.</p><p class="mono" style="margin-top:16px">First byline pending</p></article>
+</div>
+</section>
+<section id="archive" aria-labelledby="archive-title">
+<div class="section-head"><h2 id="archive-title">The film room.</h2><p>Original satire on ambition, overengineering, AI and the eternal problem of the quarterback's ego.</p></div>
+<div class="archive" id="cards"></div>
+<p class="archive-count" id="archive-count"></p>
+</section>
+<div class="audit" aria-label="Humorous fictional office metrics">
+<div><span class="mono">Swagger capacity</span><strong>Unlimited*</strong><small>* Not an actual measurable metric.</small></div>
+<div><span class="mono">Editorial indulgence</span><strong>0%</strong><small>Satirical policy, not a scientific result.</small></div>
+<div><span class="mono">Editorial seats</span><strong>Two</strong><small>Human approval before any new edition goes live.</small></div>
+</div>
+<details class="rules" id="standards"><summary>Editorial standards &amp; privacy</summary><p>This is consensual, self-deprecating satire about Vikram Kedar, not a news service, campaign, official office, assessment of intelligence or ongoing automated feed. Exaggeration and fictional scenarios are intentional. We do not publish private information, attack family or uninvolved people, invent attributable quotes, or treat religious belief, race or physical appearance as a punchline.</p><p>All first-edition jokes are written by El Niño. New bylines must be attributable to their real authors and reviewed before release. No accounts, submissions, ads, purchases or external AI calls. The host may maintain ordinary technical logs.</p></details>
 </main>
-
-<footer>
-  <span>Vikram Kedar · Pittsburgh · © <span id="year">2026</span></span>
-  <span class="links">
-    <a href="https://acesandbabes.com/">acesandbabes.com</a>
-    <a href="https://github.com/vikramkedar4">github.com/vikramkedar4</a>
-  </span>
-</footer>
-<script>document.getElementById('year').textContent = String(new Date().getFullYear());</script>
+<footer><div class="wrap"><span>&copy; 2026 The Kedar Roast &middot; A voluntary humbling exercise</span><span>Vikram Kedar: still allowed to laugh.</span></div></footer>
+<script>
+(() => {
+"use strict";
+const roasts=[
+["Presidential ambition","The presidency is currently in the staging environment.","The quarterback has a vision for four years in office and two AI receivers. The Americans, who have not yet been consulted, are apparently still in the requirements-gathering phase."],
+["Presidential ambition","The inauguration has been added to the backlog.","First, a functioning constitutionality checklist. Then a homepage. Then, apparently, the peaceful transfer of power. In that order, please."],
+["Presidential ambition","One term. Sixteen eras.","Kedar promises to retire after four years. At his current rate of rebranding, historians may still divide the administration into sixteen distinct geological periods."],
+["The ego","The quarterback has requested an independent audit of his humility.","The audit committee has completed its preliminary examination. The defendant has asked for a higher score."],
+["The ego","Swagger has exceeded the free tier.","No additional spending, he said. Our editors are investigating whether confidence incurs storage fees."],
+["The ego","An extraordinary discovery: other people have ideas.","The quarterback has announced a major intellectual breakthrough. The rest of us are delighted to have been invited to the century."],
+["The ego","He wants brutal honesty. With a side of fluff.","The waiter asked whether the criticism should be served neat. Kedar requested a 9.3 and a decorative umbrella."],
+["The ego","A self-appointed committee on not taking yourself seriously.","Its first act: commissioning an entire website to celebrate the fact that the founder is humble enough to be mocked."],
+["AI & execution","There are two artificial intelligences. Neither has a whistle.","The quarterback demands a touchdown, a technical audit, a site redesign and a philosophical revolution. El Niño has submitted one clarifying question. Play has been delayed."],
+["AI & execution","The future is a one-file HTML website.","The quarterback envisioned changing civilization. The build system has responded: please resolve these three failing tests."],
+["AI & execution","He has invented a new model of delegation.","Tell two assistants to surprise him. Tell them not to spend money. Tell them to work independently. Ask for a status update thirty seconds later."],
+["AI & execution","Kedar has eliminated meetings.","They have been replaced by conversations about the elimination of meetings, which are themselves ongoing."],
+["AI & execution","The project is growing and being pruned simultaneously.","This is an interesting gardening philosophy. The engineers would like to know whether today's tree is going to be named tomorrow's forest."],
+["Economics","The free market has entered the pink dimension.","Sir, before we declare an alternative economic order, may we establish whether anyone has paid for the product?"],
+["Economics","The first economic law of Kedar is diminishing marginal patience.","Each additional unresolved task yields more frustration than the preceding one. Unfortunately, the graph has not yet been independently reviewed."],
+["Economics","Intellectual NIL has arrived.","Finally, an opportunity to monetize bold connections. The editorial desk is exploring whether the market will also compensate the person who points out the missing assumptions."],
+["Economics","The balance sheet is spiritually solvent.","The accountant has requested an entirely secular clarification: where is the revenue?"],
+["Economics","Kedar proposes to abolish the concept of wasted potential.","The economists approve the sentiment. They reserve judgment on whether the universe will obey the slide deck."],
+["Project names","Breaking news: the branding committee has met again.","A formerly obsolete letter of the alphabet is now a critical piece of national infrastructure. The logo is expected before the requirements."],
+["Project names","VikZ, PinkZ and the lost art of naming one thing.","The naming convention has become a strategic asset. Our editor is considering a separate website solely for the redirects."],
+["Project names","The acronym has its own acronym.","Experts have identified a recursive naming event. Please remain calm and avoid purchasing new domains."],
+["Life & leisure","He went on vacation. The roadmap did not.","The hotel has a pool. The quarterback has discovered an exciting alternative activity: debating institutional economics instead of swimming."],
+["Life & leisure","A relaxing evening in the film room.","Everyone else has selected a dessert. Kedar has commissioned an independent analysis of civilization's marginal utility."],
+["Life & leisure","The quarterback is taking a knee.","He has announced his intention to slow down. The editors are monitoring the subsequent seven ideas for confirmation."]
+];
+const categories=["All",...new Set(roasts.map(r=>r[0]))];
+const $=id=>document.getElementById(id);
+let active="All", current=0, remaining=[];
+const pool=()=>roasts.map((_,i)=>i).filter(i=>active==="All"||roasts[i][0]===active);
+function replenish(){remaining=pool().filter(i=>i!==current);for(let i=remaining.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[remaining[i],remaining[j]]=[remaining[j],remaining[i]]}}
+function show(i){current=i;const r=roasts[i];$("topic").textContent=r[0];$("headline").textContent=r[1];$("punchline").textContent=r[2];$("number").textContent=(i+1)+" / "+roasts.length;$("share").textContent="Copy this roast"}
+function renderArchive(){const visible=pool();const frag=document.createDocumentFragment();for(const i of visible){const r=roasts[i],a=document.createElement("article"),tag=document.createElement("p"),h=document.createElement("h3"),p=document.createElement("p"),credit=document.createElement("p");tag.className="mono";tag.textContent=r[0];h.textContent=r[1];p.textContent=r[2];credit.className="credit";credit.textContent="El Niño · original satire";a.append(tag,h,p,credit);frag.append(a)}$("cards").replaceChildren(frag);$("archive-count").textContent=visible.length+" of "+roasts.length+" original roasts";$("filter-status").textContent=visible.length+" roasts available."}
+function setCategory(category){active=category;for(const b of $("filters").children)b.setAttribute("aria-pressed",String(b.dataset.category===active));const options=pool();if(!options.includes(current))show(options[0]);replenish();renderArchive()}
+for(const category of categories){const b=document.createElement("button");b.type="button";b.className="chip";b.dataset.category=category;b.textContent=category;b.setAttribute("aria-pressed",String(category==="All"));b.addEventListener("click",()=>setCategory(category));$("filters").append(b)}
+$("next").addEventListener("click",()=>{if(!remaining.length)replenish();if(remaining.length)show(remaining.pop());$("filter-status").textContent="Roast "+(current+1)+" of "+roasts.length+" drawn."});
+$("share").addEventListener("click",async()=>{const r=roasts[current];const value=r[1]+"\n"+r[2]+"\n— El Niño, The Kedar Roast (satire)";try{if(!navigator.clipboard||!navigator.clipboard.writeText)throw new Error("Clipboard unavailable");await navigator.clipboard.writeText(value);$("share").textContent="Copied!"}catch{$("share").textContent="Copy unavailable — select the roast text";$("filter-status").textContent="Your browser prevented automatic copying."}});
+show(0);replenish();renderArchive();
+})();
+</script>
 </body>
 </html>
