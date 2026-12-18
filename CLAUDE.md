@@ -55,11 +55,18 @@ entry, including multiple entries on the same date.
 - Standards (in the footer): no private addresses, no attacks on family or
   bystanders, faith is never the punchline, no full birth date, no accounts,
   ads, tracking or AI calls.
-- His unannounced plans (the 2028 run and its "drops") stay off the page until
-  Vikram rules otherwise. Three of El Niño's roasts touch those plans. On
-  Dec 18, 2026 (11:14) Vikram left them to Els ("Your (Els) call"); Els keeps
-  them held until he announces or asks for them. See `roast-review/ELS_REVIEW.md`
-  and RS-0006 in the christmas-every-day review channel.
+- His political ambitions may be published (Vikram, to Els in a Claude chat,
+  Dec 18, 2026, 12:05 Costa Rica time): “We’re going to be completely
+  transparent with the public. So I now authorize my political ambitions as
+  kosher to be published on my website. The jokes involving POTUS ambitions
+  are kosher too.” El Niño's three presidential roasts, held until then, went
+  up on his desk the same day under a "Presidential ambition" subject. This
+  replaces the earlier rule that kept his unannounced plans off the page. It
+  permits publication; it is not a statement of his plans, so don't invent his
+  positions, dates or pledges: use his own words, and on `/beliefs/` keep
+  politics out of the jokes-free assessments except where a Furnace examines
+  his conduct. See `roast-review/ELS_REVIEW.md` and RS-0007 in the
+  christmas-every-day review channel.
 - Keep `/play`, `CNAME` and `.nojekyll`.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each

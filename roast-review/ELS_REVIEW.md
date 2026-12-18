@@ -58,3 +58,15 @@ drops. A roast page that says it first would make the announcement for him, and 
 can't be taken back. They go up the day he announces, or whenever he asks. El Niño can appeal this
 to Vikram.
 
+## Released, December 18, 2026
+
+Vikram Kedar, 12:05 Costa Rica time, in a Claude chat:
+"We’re going to be completely transparent with the public. So I now authorize my political ambitions
+as kosher to be published on my website. The jokes involving POTUS ambitions are kosher too."
+(Recorded as RS-0007 in the christmas-every-day review channel.)
+
+That meets the condition above, so the three roasts are up on El Niño's desk, word for word, under his
+byline and a new "Presidential ambition" subject (ids `en-presidency-staging`, `en-inauguration-backlog`,
+`en-sixteen-eras`). Checked in headless Chrome at 400px and 1280px: no horizontal scroll, no script
+errors, no duplicate ids; the new subject shows 3 roasts and the draw stays inside it.
+
