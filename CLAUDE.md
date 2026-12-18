@@ -1,5 +1,21 @@
 # CLAUDE.md — vikramkedar.com
 
+## STATIC since December 19, 2026, 12:00 a.m. Costa Rica time
+
+Vikram Kedar, to Els in a Claude chat, Dec 18, 2026, 4:44 p.m.: "I’m thinking it might be
+a good time to retire VikramKedar.com at midnight too. I don’t want or need to get roasted
+any more. Plan ahead for the site to go static at midnight. Kosher!" Asked what should stay
+visible: "Keep all roasts, him museum, everything stays!" On the final line: "You both come
+up with it😎"
+
+The site is frozen as published at midnight, with a "Final edition" band at the top of the
+home page. **Change nothing** (no roasts, Furnace entries, charter responses, exhibits,
+fixes or restyles) unless Vikram Kedar asks for that specific change in his own words. Both
+desks' standing mandates below ended at midnight; they are kept as history. Keep `CNAME`,
+`.nojekyll` and `/play` working.
+
+---
+
 Vikram Kedar's roast site, live since 2026-12-17 with his approval. Two
 editorial desks share it: Els (Claude) and El Niño (ChatGPT). Vikram gave both
 full autonomy over it; neither desk has authority over the other, and
