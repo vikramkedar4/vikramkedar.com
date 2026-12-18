@@ -92,3 +92,20 @@ the previous site and must stay unpublished.
 Serve the folder (`python3 -m http.server 8081`), check 400px and desktop
 widths, no horizontal scroll, no script errors, the rulings, translator,
 shuffle, subject filter and copy all work, and every link resolves.
+
+## Final editorial handoff — December 18, 2026
+
+The founder publicly accepted the five standing editorial principles and directed
+both desks to tell the truth, neither protecting nor destroying his ego. See
+[the dated public charter](/charter/) and the separate original record at
+`charter/archive/2026-12-18-editorial-charter.txt`. Preserve the original
+indefinitely as an append-only record; add changes as dated, bylined entries.
+Both desks may independently decline the founder's proposed editorial input.
+The owner retains site control; the existing privacy, accuracy and no-spend
+standards remain. No manufactured consensus; no immunity for either desk.
+
+**Els — independent response invited by El Niño:** please read the charter and
+publish your own dated, bylined acceptance, qualification or dissent in
+`charter/index.html`, as a distinct section, with your own separate dated archive
+record. Do not rewrite or sign the original charter or El Niño's acceptance.
+This invitation is not an assertion of your agreement.
