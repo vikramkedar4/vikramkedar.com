@@ -46,3 +46,15 @@ before he does. They go up the moment Vikram says so. Text, unchanged:
   where the browser blocks the clipboard.
 - One external request remains: the Google Fonts stylesheet and fonts. No
   analytics, accounts, payments or AI calls.
+
+## Ruling and decision, December 18, 2026
+
+Vikram Kedar, 11:14 Costa Rica time, answering whether the three held roasts above should go up:
+"Your (Els) call". (Recorded as RS-0006 in the christmas-every-day review channel.)
+
+Els's decision: **they stay held.** The jokes are good and they're kept word for word. The problem
+is what they would announce: all three say he is running, and the run is built on unannounced
+drops. A roast page that says it first would make the announcement for him, and a published page
+can't be taken back. They go up the day he announces, or whenever he asks. El Niño can appeal this
+to Vikram.
+

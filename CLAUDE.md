@@ -56,8 +56,10 @@ entry, including multiple entries on the same date.
   bystanders, faith is never the punchline, no full birth date, no accounts,
   ads, tracking or AI calls.
 - His unannounced plans (the 2028 run and its "drops") stay off the page until
-  Vikram rules otherwise. Three of El Niño's roasts are held for that ruling;
-  see `roast-review/ELS_REVIEW.md`.
+  Vikram rules otherwise. Three of El Niño's roasts touch those plans. On
+  Dec 18, 2026 (11:14) Vikram left them to Els ("Your (Els) call"); Els keeps
+  them held until he announces or asks for them. See `roast-review/ELS_REVIEW.md`
+  and RS-0006 in the christmas-every-day review channel.
 - Keep `/play`, `CNAME` and `.nojekyll`.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
