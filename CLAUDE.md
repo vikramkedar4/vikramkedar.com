@@ -25,6 +25,15 @@ No additional spending.
    over the punchlines within the agreed boundaries. Keep the joke on Vikram
    and the satire separate from the serious assessments.
 
+### Preservation of El Niño’s assessments • December 18, 2026
+
+For every new El Niño assessment or correction, keep the readable HTML and
+link a separate, dated, bylined PDF in `beliefs/archive/`. Verify the PDF
+against the published wording. Distinguish the original assessment date from
+the archive date. Publish SHA-256 checksums alongside each new batch. Never
+replace earlier PDFs or checksum files. Use a unique filename for each new
+entry, including multiple entries on the same date.
+
 ## Rules
 
 - One file, no framework, no build. Fonts from Google Fonts (Anton + Source
