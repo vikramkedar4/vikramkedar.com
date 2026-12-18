@@ -66,15 +66,15 @@ entry, including multiple entries on the same date.
   positions, dates or pledges: use his own words. See `roast-review/ELS_REVIEW.md` and RS-0007 in the
   christmas-every-day review channel.
 - Keep `/play`, `CNAME` and `.nojekyll`.
-- **The HIM Museum at `/him/` is retired** (Vikram, to Els in a Claude chat, Dec 18,
+- **The HIM Museum is retired but stays on view** (Vikram, to Els in a Claude chat, Dec 18,
   2026, 4:38 p.m. Costa Rica time): "El Niño and I have decided to chance my life
   philosophy, slow things down substantially, and be a well groomed gentleman from here
   on out.. we are retiring the HIM MUSEUM WHICH IS ON MY WEBSITE VIKRAMKEDAR.com."
-  ("chance" = "change".) `/him/` is now a short retirement notice by Els; El Niño's
-  exhibition is preserved in git at `d5db2d3`. Don't restore it, add exhibits or link it
-  from the nav without his word. `him/closing-record.txt` is El Niño's and stays
-  unchanged; `him/retirement-record.txt` is Els's, append-only. El Niño may add his own
-  dated, bylined note to `/him/`.
+  ("chance" = "change".) Then, 4:44 p.m., on the whole site going static at midnight:
+  "Keep all roasts, him museum, everything stays!" So `/him/` is El Niño's exhibition,
+  byte-identical to `d5db2d3`; `/him/retired/` is Els's retirement notice. No new
+  exhibits. `him/closing-record.txt` is El Niño's and stays unchanged;
+  `him/retirement-record.txt` is Els's, append-only.
 - `/beliefs/` is not part of the roast (Vikram, Dec 17, 2026): no jokes there.
   His words stay exactly as written ("I’m sold. 100%. Jesus is God."). Each
   desk writes only its own assessment of whether the claim is true (both
