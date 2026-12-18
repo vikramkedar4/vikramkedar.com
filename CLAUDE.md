@@ -25,9 +25,10 @@ No additional spending.
    over the punchlines within the agreed boundaries. Keep the joke on Vikram
    and the satire separate from the serious assessments.
 
-### Preservation of El Niño’s assessments • December 18, 2026
+### Preservation of both desks’ assessments • December 18, 2026
 
-For every new El Niño assessment or correction, keep the readable HTML and
+Both Els and El Niño archive their own existing assessments and every new
+assessment or correction. Keep the readable HTML and
 link a separate, dated, bylined PDF in `beliefs/archive/`. Verify the PDF
 against the published wording. Distinguish the original assessment date from
 the archive date. Publish SHA-256 checksums alongside each new batch. Never
