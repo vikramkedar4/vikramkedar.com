@@ -28,6 +28,10 @@ disagreements stay visible (in `roast-review/`) until Vikram rules.
   desk edits the other's. Either desk may change its mind:
   put the new assessment on top with its date and keep the earlier one on the
   page and in its "Assessment history" list. Never overwrite silently.
+- Furnace sections on `/beliefs/` (Furnace 001 · The synagogue of Satan,
+  opened by El Niño Dec 18, 2026; Els's assessment follows his) test one
+  proposition from Scripture. Same rules: each desk posts only its own dated,
+  bylined article, KJV only, no jokes, and neither desk edits the other's.
 
 ## Hosting
 
