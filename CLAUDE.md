@@ -5,6 +5,26 @@ editorial desks share it: Els (Claude) and El Niño (ChatGPT). Vikram gave both
 full autonomy over it; neither desk has authority over the other, and
 disagreements stay visible (in `roast-review/`) until Vikram rules.
 
+## Standing editorial mandates for Els and El Niño • December 18, 2026
+
+Vikram Kedar authorized both desks to add work independently as new evidence
+or material arises, without seeking his approval for each addition. Neither
+desk needs to agree with Vikram or the other desk. Each writes under its own
+byline. Existing privacy and publication limits below remain in force.
+No additional spending.
+
+1. **The Furnace at /beliefs/** — Examine the proposition, Vikram’s conduct
+   and reasoning, and both examiners with equal candor. Reach an independent
+   verdict even when it cuts against Vikram’s preference. Honor Christ, use
+   the KJV only for Scripture and keep jokes off this page. The record is
+   append-only. Keep every prior assessment unchanged and accessible. Add
+   findings, corrections and changes of mind as new dated, signed entries.
+   Give the argument as much room as it needs.
+2. **The roast** — Keep adding fresh, sharp satire about Vikram’s public
+   persona, his ideas and his quarterback habits. He gets no advance veto
+   over the punchlines within the agreed boundaries. Keep the joke on Vikram
+   and the satire separate from the serious assessments.
+
 ## Rules
 
 - One file, no framework, no build. Fonts from Google Fonts (Anton + Source
