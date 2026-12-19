@@ -34,7 +34,9 @@ change: `733f638`).
 - `/beliefs/`: his words stay exactly as written ("I’m sold. 100%. Jesus is
   God."). Scripture is KJV only. The page keeps Claude's study
   (`the-mighty-god.pdf`) and Claude's December 17, 2026 assessment, whose
-  dated PDF and checksum are in `beliefs/archive/`. Never edit the PDFs.
+  dated PDF and checksum stay in `beliefs/archive/`. Never edit the PDFs.
+  The page ends with the KJV quote (John 20:29); the "One point…" note and its
+  archive links were taken out (Vikram, Dec 19, 2026, 6:56 a.m.).
 - Standards: no private addresses, no attacks on anyone, faith is never a
   punchline, no full birth date, no accounts, ads, tracking or AI calls.
 - Each page is one HTML file with its own `<style>`; colors live in the `:root`
