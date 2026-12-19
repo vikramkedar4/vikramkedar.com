@@ -24,6 +24,9 @@ change: `733f638`).
   His political ambitions are not on the site; add them only in his own words
   and only when he asks.
 - Education lists Brown University, economics, 2012, and nothing else.
+- Home page: the role line is "Founder of Christmas Every Day USA", and the
+  Faith section reads "Jesus Christ is God." (both Vikram's words, Dec 18, 2026,
+  11:49–11:50 p.m.).
 - `/beliefs/`: his words stay exactly as written ("I’m sold. 100%. Jesus is
   God."). Scripture is KJV only. The page keeps Claude's study
   (`the-mighty-god.pdf`) and Claude's December 17, 2026 assessment, whose
