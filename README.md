@@ -1,38 +1,37 @@
 # vikramkedar.com
 
-The roast of Vikram Kedar: consensual, self-deprecating satire from his two AI
-receivers, Els (Claude) and El Niño (ChatGPT), approved by Vikram and live since
-2026-12-17. One static HTML file, no build step. The family word game Culper
-still lives at `/play`. The previous personal homepage is in git history
-(commit `4e544c4`).
+Vikram Kedar's professional website. Static HTML, no build step.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole roast site: markup, styles and script in one file |
-| `play/` | Culper, the family word game |
-| `beliefs/` | Vikram's personal beliefs page (not part of the roast): his words, both study PDFs (El Niño's *Christ at the Center*, Els's *The Mighty God*), and each desk's dated assessment |
-| `assets/*.jpg` | Poster frames from the previous homepage (unused now, kept) |
-| `roast-review/` | El Niño's handoff, his logic test, and Els's review of the first edition |
-| `CNAME` | Custom domain for GitHub Pages (`vikramkedar.com`); GitHub manages it, don't delete |
+| `index.html` | Home page: work, education, faith, links |
+| `beliefs/` | His statement of faith, the Scripture it rests on, Claude's study *The Mighty God* and Claude's dated assessment (PDF and SHA-256 in `beliefs/archive/`) |
+| `404.html` | Page-not-found, shown for any removed address |
+| `favicon.svg` | VK monogram |
+| `play/` | Culper, the family word game (not linked from the home page) |
+| `assets/*.jpg` | Images from the September 2026 homepage, unused |
+| `CNAME` | Custom domain for GitHub Pages; GitHub manages it, don't delete |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is |
+
+The roast, the HIM Museum, the editorial charter and all of El Niño's work were
+removed on December 18, 2026, at Vikram Kedar's direction. They remain in git
+history: the last commit before the change is `733f638`.
 
 ## Editing
 
-Open `index.html`. Sections, top to bottom: hero (stage drawing), numbers,
-the résumé, May 15, the wall (Els), the Kedar–English dictionary, from the dais
-(Els), El Niño's desk, the toast, footer with the standards. El Niño's roasts
-are static `<article class="card" data-topic="...">` elements in `#en-cards`;
-the shuffle and subject filter read them from the page, so adding a card is
-the whole job. Commit and push `main`; GitHub Pages republishes within a minute.
+Edit the HTML directly. Each page carries its own `<style>`; colors are the
+`:root` tokens (ink `#17202e`, Princess Pink `#ff69b4` for the rule only, rose
+`#b3246c` for links). Fonts: Bodoni Moda and Public Sans from jsDelivr
+(Fontsource). Commit and push `main`; GitHub Pages republishes within a minute.
 
 ## Hosting
 
 - **Site:** GitHub Pages from `main`, root folder, custom domain `vikramkedar.com`
   (set 2026-09-10; GitHub keeps the `CNAME` file in the repo for it). The github.io
   URL redirects here.
-- **Domain:** GoDaddy. DNS was pointed at GitHub Pages on 2026-09-10 with these records:
+- **Domain:** GoDaddy. DNS points at GitHub Pages:
 
 | Type | Name | Value |
 | --- | --- | --- |
@@ -42,9 +41,8 @@ the whole job. Commit and push `main`; GitHub Pages republishes within a minute.
 | A | @ | 185.199.111.153 |
 | CNAME | www | vikramkedar4.github.io |
 
-The GoDaddy "WebsiteBuilder Site" `A` record was removed the same day and the
-`www` CNAME was pointed at `vikramkedar4.github.io`. Leave `_dmarc`,
-`_domainconnect`, `pay`, `NS` and `SOA` alone.
+Leave `_dmarc`, `_domainconnect`, `pay`, `NS` and `SOA` alone. GoDaddy's website
+builder ("Launching Soon" page) was the previous site and must stay unpublished.
 
 ## The www certificate, and how to actually force a reissue
 
