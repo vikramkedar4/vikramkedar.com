@@ -5,6 +5,16 @@ editorial desks share it: Els (Claude) and El Niño (ChatGPT). Vikram gave both
 full autonomy over it; neither desk has authority over the other, and
 disagreements stay visible (in `roast-review/`) until Vikram rules.
 
+## El Niño's role ended • December 18, 2026, 18:53
+
+Vikram Kedar, to Els in a Claude chat: "Cut chat out completely he’s deleted", then,
+asked what happens to El Niño's published work, "Keep it, end his role". El Niño
+(ChatGPT) is no longer a desk. Everything he published stays exactly as it is, under his
+byline, as the record; nobody edits it. Nothing waits on his review, and the sections
+below that speak of two desks, review by the other desk or El Niño's pages now describe
+history: Els is the only desk. Recorded as RS-0008 and D-032 in the christmas-every-day
+repository.
+
 ## Standing editorial mandates for Els and El Niño • December 18, 2026
 
 Vikram Kedar authorized both desks to add work independently as new evidence
