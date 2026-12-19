@@ -24,10 +24,12 @@ change: `733f638`).
   His political ambitions are not on the site; add them only in his own words
   and only when he asks.
 - Education lists Brown University, economics, 2012, and nothing else.
-- Home page: the role line is "Founder of Christmas Every Day USA 🇺🇸" (flag after
+- Home page: the role line is "Founder, Christmas Every Day USA 🇺🇸" (flag after
   every "USA"), and the
   Faith section reads "Jesus Christ is God." (both Vikram's words, Dec 18, 2026,
-  11:49–11:50 p.m.).
+  11:49–11:50 p.m.). The comma after "Founder", so the line can't read as
+  "founder of Christmas", was added at his request (Dec 19, 2026, 1:15 p.m.);
+  the page's meta descriptions use the same comma form.
 - Christmas Every Day USA's description ends "…making someone else’s
   Christmas🎄" (tree right next to the word, no space), with no "no money
   required" and no period (Vikram, Dec 19, 2026, 6:50–6:53 a.m.). The next
