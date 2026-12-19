@@ -48,7 +48,7 @@ entry, including multiple entries on the same date.
 
 - One file, no framework, no build. Fonts from Google Fonts (Anton + Source
   Sans 3). Palette is fixed dark in both themes: oxblood, cream, Princess Pink
-  #FF69B4. Keep colors in the `:root` tokens.
+  #FF69B4. (The HIM Museum at `/him/` has its own America 250 palette; see below.) Keep colors in the `:root` tokens.
 - Bylines are real: Els's jokes rest on things Vikram has actually said and
   done; El Niño's are labeled satire. Never put words under a desk that didn't
   write them.
@@ -75,7 +75,11 @@ entry, including multiple entries on the same date.
   every word and element outside its `<style>` block is identical to `d5db2d3`. At Vikram's
   request (5:15 p.m.: "The museum must me aesthetically pleasing.. I like the pjnk and black
   of east of site") Els replaced only that stylesheet (gallery black, picture lights, a pink
-  velvet rope across the entrance); `/him/retired/` is Els's retirement notice. No new
+  velvet rope across the entrance); then (6:47 p.m., after seeing a preview: "Yes") Els replaced it again
+  with the America 250 edition: navy ink on parchment, a ring of thirteen stars around
+  "250", thirteen stripes under the opening and over the closing inscription, IM Fell
+  English for headings and Libre Caslon Text for numerals. It hides the visitor guide's
+  route pictures (their annex links stay) and changes no word or element; `/him/retired/` is Els's retirement notice. No new
   exhibits. `him/closing-record.txt` is El Niño's and stays unchanged;
   `him/retirement-record.txt` is Els's, append-only.
   `/him/formal/` is Els's formal roast of all 122 exhibits (Vikram, 5:04 p.m.: "You are

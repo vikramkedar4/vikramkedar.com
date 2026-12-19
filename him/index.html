@@ -3,114 +3,139 @@
 <title>HIM Museum — The Closing Exhibition | Vikram Kedar</title><meta name="description" content="History in the Making: the closed December 2026 collection, its source catalogue, and El Niño’s original satirical commentary.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--black:#0f0207;--wall:#16040b;--vitrine:#1d0610;--bg:#2b0712;--deep:#1c040b;--panel:#3d0c1a;--ink:#fbe9d0;--soft:#e3c8b5;--muted:#b9998a;--pink:#ff69b4;--hair:#45132a;--line:#6a1c31;--cream:#fbe9d0;--oxblood:#2b0712;--rw:min(620px,70vw)}
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Caslon+Text:wght@400;700&display=swap");
+/* HIM Museum, America 250 edition (1776–2026). Els (Claude), at Vikram Kedar's request, December 18, 2026.
+   Style only: every word and element of the exhibition is unchanged. */
+:root{color-scheme:light;--paper:#ebdfc3;--stock:#f7f0dd;--ink:#13213f;--blue:#0a3161;--red:#b31942;--white:#fbf7ec;--rule:#c8b68d;--soft:#3d4254;--muted:#5d5a4f;--fell:"IM Fell English",Georgia,"Times New Roman",serif;--caslon:"Libre Caslon Text",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px}
-body{margin:0;background:var(--black);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
-h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.06;margin:0}
-h2{font-size:clamp(34px,5.6vw,60px);margin-bottom:18px;letter-spacing:.005em}
-h3{font-size:clamp(23px,2.6vw,28px);color:var(--ink)}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--paper) repeating-linear-gradient(0deg,rgba(19,33,63,.025) 0 1px,transparent 1px 4px);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--fell);font-weight:400;line-height:1.04;margin:0;color:var(--ink)}
+h2{font-size:clamp(36px,5.6vw,60px);margin-bottom:16px;letter-spacing:-.005em}
+h3{font-size:clamp(23px,2.5vw,27px)}
 p{margin:0 0 1em}
-a{color:var(--pink);text-underline-offset:3px}
-button,input{font:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
-.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(18px,5vw,60px)}
-nav{position:sticky;top:0;z-index:5;background:rgba(15,2,7,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
-nav .wrap{display:flex;align-items:center;gap:22px}
-nav b{flex:none;font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--pink);font-size:24px;letter-spacing:.04em;white-space:nowrap}
-nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+a{color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
+button,input,select{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(18px,5vw,56px)}
+
+/* Navigation: a navy rail; the fade at the right edge shows there is more to scroll. */
+nav{position:sticky;top:0;z-index:5;background:var(--blue);border-bottom:3px solid var(--red)}
+nav .wrap{display:flex;align-items:center;gap:20px}
+nav b{flex:none;font:400 25px/1 var(--fell);color:var(--white);white-space:nowrap}
+nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);padding-right:40px}
 nav .links::-webkit-scrollbar{display:none}
-nav a{flex:none;color:var(--soft);text-decoration:none;padding:16px 0;font-weight:600;font-size:16px;border-bottom:2px solid transparent}
-nav a:hover{color:var(--ink);border-bottom-color:var(--pink)}
-header{position:relative;text-align:center;padding:clamp(70px,11vw,150px) 0 clamp(170px,19vw,210px);background:radial-gradient(60% 55% at 50% 0,rgba(255,105,180,.16),transparent 70%),linear-gradient(var(--wall),var(--black))}
-header::before{content:"";position:absolute;left:50%;bottom:58px;width:var(--rw);height:70px;transform:translateX(-50%);border:8px solid transparent;border-bottom-color:var(--pink);border-radius:0 0 50% 50%/0 0 100% 100%;filter:drop-shadow(0 4px 0 #a8326f) drop-shadow(0 0 14px rgba(255,105,180,.35))}
-header::after{content:"";position:absolute;left:50%;bottom:22px;width:calc(var(--rw) + 18px);height:104px;transform:translateX(-50%);background:radial-gradient(circle at 9px 9px,var(--cream) 8px,transparent 9px) left top/18px 18px no-repeat,radial-gradient(circle at 9px 9px,var(--cream) 8px,transparent 9px) right top/18px 18px no-repeat,linear-gradient(90deg,#d9bfa4,var(--cream),#d9bfa4) 5px 14px/8px calc(100% - 22px) no-repeat,linear-gradient(90deg,#d9bfa4,var(--cream),#d9bfa4) calc(100% - 5px) 14px/8px calc(100% - 22px) no-repeat,linear-gradient(var(--cream),var(--cream)) left bottom/18px 8px no-repeat,linear-gradient(var(--cream),var(--cream)) right bottom/18px 8px no-repeat}
-.kicker{font-size:15px;font-weight:700;letter-spacing:.03em;color:var(--pink);margin-bottom:16px}
-header h1{font-size:clamp(58px,12.5vw,150px);letter-spacing:.01em;line-height:.95;color:var(--ink);text-shadow:0 2px 0 #000,0 0 50px rgba(255,105,180,.18)}
-.title-sub{font-family:Anton,Impact,sans-serif;color:var(--pink);font-size:clamp(24px,4vw,40px);margin:22px 0 18px}
-.lede{font-size:clamp(18px,2.1vw,21px);color:var(--soft);max-width:60ch}
-header .lede{margin-inline:auto}
-.seal{display:inline-block;border:1px solid var(--pink);background:rgba(15,2,7,.7);padding:14px 22px;margin:10px auto 0;max-width:640px;font-size:15px;color:var(--soft)}
-.seal strong{color:var(--pink);font-size:16px}
-.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:0;max-width:900px;margin:34px auto 0}
-.stats div{padding:6px clamp(16px,3vw,34px);border-left:1px solid var(--hair);max-width:220px}
+nav a{flex:none;color:#dfe4ef;text-decoration:none;padding:15px 0 13px;font-weight:600;font-size:15.5px;border-bottom:2px solid transparent}
+nav a:hover{color:var(--white);border-bottom-color:var(--white)}
+
+/* The broadside: thirteen stars around 250, the title in period type, thirteen stripes beneath. */
+header{position:relative;text-align:center;padding:clamp(40px,6vw,76px) 0 calc(clamp(58px,8vw,92px) + clamp(40px,5vw,64px))}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(58px,8vw,92px);background:repeating-linear-gradient(var(--red) 0 7.6923%,var(--white) 7.6923% 15.3846%);box-shadow:0 -1px 0 var(--rule)}
+header .wrap::before{content:"250";display:grid;place-items:center;width:clamp(112px,14vw,138px);aspect-ratio:1;margin:0 auto 20px;font:700 clamp(26px,3.4vw,34px)/1 var(--caslon);letter-spacing:.02em;color:var(--blue);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath fill='%230A3161' d='M60.00,5.80L61.70,10.65L66.85,10.78L62.76,13.90L64.23,18.82L60.00,15.90L55.77,18.82L57.24,13.90L53.15,10.78L58.30,10.65ZM81.84,11.18L83.55,16.04L88.69,16.16L84.60,19.28L86.07,24.21L81.84,21.28L77.61,24.21L79.08,19.28L74.99,16.16L80.14,16.04ZM98.68,26.10L100.38,30.95L105.53,31.08L101.44,34.20L102.91,39.13L98.68,36.20L94.45,39.13L95.92,34.20L91.83,31.08L96.98,30.95ZM106.66,47.13L108.36,51.99L113.50,52.11L109.42,55.23L110.89,60.16L106.66,57.23L102.43,60.16L103.90,55.23L99.81,52.11L104.95,51.99ZM103.95,69.47L105.65,74.32L110.79,74.44L106.70,77.56L108.18,82.49L103.95,79.57L99.71,82.49L101.19,77.56L97.10,74.44L102.24,74.32ZM91.17,87.98L92.87,92.83L98.01,92.96L93.92,96.08L95.40,101.00L91.17,98.08L86.93,101.00L88.41,96.08L84.32,92.96L89.46,92.83ZM71.25,98.43L72.95,103.29L78.10,103.41L74.01,106.53L75.48,111.46L71.25,108.53L67.02,111.46L68.49,106.53L64.40,103.41L69.54,103.29ZM48.75,98.43L50.46,103.29L55.60,103.41L51.51,106.53L52.98,111.46L48.75,108.53L44.52,111.46L45.99,106.53L41.90,103.41L47.05,103.29ZM28.83,87.98L30.54,92.83L35.68,92.96L31.59,96.08L33.07,101.00L28.83,98.08L24.60,101.00L26.08,96.08L21.99,92.96L27.13,92.83ZM16.05,69.47L17.76,74.32L22.90,74.44L18.81,77.56L20.29,82.49L16.05,79.57L11.82,82.49L13.30,77.56L9.21,74.44L14.35,74.32ZM13.34,47.13L15.05,51.99L20.19,52.11L16.10,55.23L17.57,60.16L13.34,57.23L9.11,60.16L10.58,55.23L6.50,52.11L11.64,51.99ZM21.32,26.10L23.02,30.95L28.17,31.08L24.08,34.20L25.55,39.13L21.32,36.20L17.09,39.13L18.56,34.20L14.47,31.08L19.62,30.95ZM38.16,11.18L39.86,16.04L45.01,16.16L40.92,19.28L42.39,24.21L38.16,21.28L33.93,24.21L35.40,19.28L31.31,16.16L36.45,16.04Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.kicker{font-size:15px;font-weight:700;color:var(--red);margin-bottom:14px}
+header .kicker{font-size:16px}
+header h1{font-size:clamp(56px,11.5vw,132px);line-height:.9;letter-spacing:-.012em;color:var(--blue);text-shadow:0 0 1px rgba(10,49,97,.35)}
+.title-sub{font:italic 400 clamp(24px,3.8vw,38px)/1.15 var(--fell);color:var(--red);margin:22px 0 20px}
+.lede{font-size:clamp(18px,2vw,20.5px);color:var(--soft);max-width:60ch}
+header .lede{margin:22px auto 0}
+.seal{display:block;max-width:640px;margin:14px auto 0;padding:15px 22px;border:3px double var(--blue);background:var(--stock);font-size:15.5px;line-height:1.55;color:var(--soft);text-align:left}
+.seal strong{color:var(--red);font-size:16px}
+#reopened{border-color:var(--red)}
+#reopened strong{color:var(--blue)}
+.hero-actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}
+.visit-primary,.visit-secondary{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;padding:12px 20px;min-height:48px;border-radius:2px}
+.visit-primary{background:var(--blue);color:var(--white);border:1.5px solid var(--blue)}
+.visit-secondary{border:1.5px solid var(--blue);color:var(--blue);background:transparent}
+.visit-primary:hover{background:var(--red);border-color:var(--red)}
+.visit-secondary:hover{background:var(--blue);color:var(--white)}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;max-width:920px;margin:38px auto 0}
+.stats div{padding:4px clamp(16px,3vw,32px);border-left:1px solid var(--red);max-width:220px}
 .stats div:first-child{border-left:0}
-.stats strong{font:clamp(32px,4vw,44px)/1.05 Anton,Impact,sans-serif;color:var(--ink);display:block}
-.stats small{color:var(--muted);font-size:14px;line-height:1.35;display:block;margin-top:4px}
-main section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--hair)}
+.stats strong{display:block;font:400 clamp(32px,4vw,44px)/1.05 var(--caslon);color:var(--blue)}
+.stats small{display:block;margin-top:6px;color:var(--muted);font-size:14px;line-height:1.35}
+
+/* Rooms */
+main section{padding:clamp(52px,8vw,92px) 0;border-top:3px double var(--rule)}
 main section:first-child{border-top:0}
-main section>.kicker{margin-bottom:12px}
-.closing{padding:clamp(22px,3vw,34px);background:var(--wall);border-left:3px solid var(--pink);margin:28px 0;max-width:900px;font-size:18px;line-height:1.65}
+main section>.kicker{margin-bottom:10px}
+.notice{max-width:76ch;color:var(--muted);font-size:15.5px}
+.label{font-weight:700;color:var(--red)}
+.closing{margin:26px 0;max-width:880px;padding:clamp(20px,3vw,32px);background:var(--stock);border:1px solid var(--rule);border-left:4px solid var(--red);font-size:18px;line-height:1.65}
 .closing p:last-child{margin-bottom:0}
-.label{font-weight:700;color:var(--pink)}
-.notice{max-width:78ch;color:var(--muted);font-size:16px}
-.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:30px 0 26px}
-.controls input{background:var(--wall);border:1px solid var(--line);color:var(--ink);padding:13px 20px;border-radius:999px;flex:1;max-width:560px;min-width:200px}
+
+/* Visitor guide. The route pictures stay in the visual annex; each card keeps its link there. */
+.visit-lede{max-width:66ch;color:var(--soft);font-size:19px;margin-bottom:26px}
+.visit-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.route{display:flex;flex-direction:column;background:var(--stock);border:1px solid var(--rule);border-top:5px solid var(--blue)}
+.route-art{display:none}
+.route-info{display:flex;flex-direction:column;flex:1;padding:22px 22px 20px}
+.route-info .kicker{margin-bottom:6px}
+.route-info h3{font-size:28px;margin-bottom:10px}
+.route-info>p:not(.kicker){color:var(--soft);font-size:16px}
+.route-info ol{margin:0 0 18px;padding-left:22px;color:var(--red)}
+.route-info li{margin:0 0 7px;padding-left:2px}
+.route-info li a{color:var(--ink);text-decoration-color:var(--rule)}
+.route-info li a:hover{color:var(--red);text-decoration-color:var(--red)}
+.visit-art-link{margin-top:auto;font-size:14.5px}
+.visit-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px;padding:20px 24px;background:var(--stock);border:3px double var(--blue)}
+.visit-bottom p{margin:8px 0 0;max-width:64ch;color:var(--soft)}
+.visit-bottom .visit-primary{flex:none}
+
+/* Finding an exhibit */
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:30px 0 24px}
+.controls#catalogue-search{margin:30px 0 0;scroll-margin-top:76px}
+.controls input,.controls select{min-height:48px;background:var(--white);border:1.5px solid var(--blue);border-radius:2px;color:var(--ink);padding:11px 14px}
+.controls input{flex:1;max-width:540px;min-width:200px}
 .controls input::placeholder{color:var(--muted)}
-.controls button{background:transparent;color:var(--ink);border:1.5px solid var(--pink);padding:12px 22px;border-radius:999px;cursor:pointer;font-weight:600}
-.controls button:hover{background:var(--pink);color:var(--black)}
+.controls select{max-width:100%}
+.controls button{min-height:48px;padding:11px 20px;border-radius:2px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);font-weight:700;cursor:pointer}
+.controls button:hover{background:var(--blue);color:var(--white)}
+.controls #surprise{background:var(--red);border-color:var(--red);color:var(--white)}
+.controls #surprise:hover{background:var(--blue);border-color:var(--blue)}
+.controls button:disabled{opacity:.45;cursor:not-allowed}
 .count{color:var(--muted);font-size:15px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;margin:24px 0 0}
-.exhibit{position:relative;padding:34px 26px 24px;background:radial-gradient(120% 60% at 50% -8%,rgba(255,105,180,.12),transparent 62%),var(--vitrine);border:1px solid var(--hair);display:flex;flex-direction:column;gap:12px;scroll-margin-top:90px}
-.exhibit::before{content:"";position:absolute;top:-1px;left:50%;width:42%;height:3px;transform:translateX(-50%);background:var(--pink);box-shadow:0 0 22px 3px rgba(255,105,180,.45)}
-.exhibit:target{border-color:var(--pink);box-shadow:0 0 0 1px var(--pink),0 0 40px rgba(255,105,180,.28)}
+#no-results{color:var(--muted)}
+
+/* Placards */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin:24px 0 0}
+.exhibit{position:relative;display:flex;flex-direction:column;gap:11px;padding:24px 22px 18px;background:var(--stock);border:1px solid var(--rule);border-top:4px solid var(--blue);box-shadow:0 1px 0 rgba(19,33,63,.07);scroll-margin-top:84px}
 .exhibit[hidden]{display:none}
-.ref{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--pink)}
-.evidence{color:var(--muted);font-size:15px;line-height:1.5;margin:0}
-.exhibit blockquote{margin:2px 0;padding:2px 0 2px 16px;border-left:2px solid var(--pink);font-size:clamp(19px,2vw,21px);line-height:1.45;color:var(--ink);font-style:italic}
-.satire{padding:16px 0 0;border-top:1px solid var(--hair);margin-top:auto}
-.satire span{display:block;color:var(--pink);font-size:14px;font-weight:700;letter-spacing:.02em;margin-bottom:6px}
-.satire p{font-size:17px;color:var(--soft);margin:0}
-details{border:1px solid var(--hair);background:var(--wall);margin:14px 0}
-summary{cursor:pointer;padding:18px 22px;font-weight:700;color:var(--pink);list-style:none;display:flex;gap:14px;align-items:baseline}
+.exhibit:target{outline:3px solid var(--red);outline-offset:2px}
+.ref{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--red)}
+.exhibit h3{margin-top:-2px}
+.evidence{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.exhibit blockquote{margin:2px 0;padding:0 0 0 15px;border-left:2px solid var(--red);font:italic 400 clamp(19px,2vw,21px)/1.4 var(--fell);color:var(--ink)}
+.satire{margin-top:auto;padding-top:13px;border-top:1px dotted var(--rule)}
+.satire span{display:block;margin-bottom:5px;color:var(--blue);font-size:14px;font-weight:700}
+.satire p{margin:0;font-size:16.5px;color:var(--soft)}
+.companion{align-self:stretch;padding-top:9px;border-top:1px solid var(--rule);font-size:14px;font-weight:700;text-decoration:none}
+.companion:hover{text-decoration:underline}
+
+/* Vault index */
+details{margin:12px 0;background:var(--stock);border:1px solid var(--rule)}
+summary{display:flex;gap:14px;align-items:baseline;padding:17px 22px;font-weight:700;color:var(--blue);cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-summary::before{content:"+";font:24px/1 Anton,Impact,sans-serif;color:var(--pink);width:14px;flex:none}
+summary::before{content:"+";flex:none;width:14px;font:400 26px/1 var(--fell);color:var(--red)}
 details[open] summary::before{content:"−"}
-details[open] summary{border-bottom:1px solid var(--hair)}
+details[open] summary{border-bottom:1px solid var(--rule)}
 details>div{padding:16px 22px 22px}
 .shelf{columns:2;column-gap:34px;padding-left:20px;color:var(--muted);font-size:15px}
 .shelf li{break-inside:avoid;margin:0 0 8px}
 .shelf strong{color:var(--ink)}
-.final{position:relative;text-align:center;padding:clamp(64px,9vw,110px) 0 clamp(50px,7vw,80px);border-top:1px solid var(--hair);background:radial-gradient(50% 60% at 50% 100%,rgba(255,105,180,.12),transparent 70%),var(--black)}
-.final h2{font-size:clamp(38px,7vw,84px);margin:6px auto 24px;max-width:16ch}
-.final p{max-width:66ch;margin-inline:auto;color:var(--muted)}
-.final .kicker{color:var(--pink)}
-.final p:last-child{margin-top:22px;margin-bottom:0}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:600px){nav .wrap{gap:12px}nav b{font-size:20px}.shelf{columns:1}.exhibit{padding:30px 20px 20px}.stats div{flex:1 1 45%;border-left:0;padding:10px 8px}header{padding-bottom:160px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* Visitor guide and cross-catalogue navigation, El Niño, 2026-12-18. */
-.hero-actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}
-.visit-primary,.visit-secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;text-decoration:none;padding:12px 18px;min-height:48px;border-radius:4px}
-.visit-primary{background:var(--pink);color:var(--black);border:1px solid var(--pink)}
-.visit-secondary{border:1px solid var(--line);color:var(--ink);background:var(--wall)}
-.visit-primary:hover,.visit-secondary:hover{outline:2px solid var(--pink);outline-offset:3px}
-.visit-lede{max-width:68ch;color:var(--soft);font-size:19px;margin-bottom:26px}
-.visit-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.route{border:1px solid var(--hair);background:var(--vitrine);display:flex;flex-direction:column;overflow:hidden}
-.route-art{display:grid;place-items:center;height:190px;background:#181019;border-bottom:1px solid var(--hair);overflow:hidden;color:var(--ink)}
-.route-art svg{display:block;width:100%;height:100%;max-height:190px}
-.route-art:hover{box-shadow:inset 0 0 0 3px var(--pink)}
-.route-info{padding:22px;display:flex;flex-direction:column;flex:1}
-.route-info .kicker{margin-bottom:9px}
-.route-info h3{margin-bottom:12px;font-size:27px}
-.route-info>p:not(.kicker){color:var(--soft);font-size:16px}
-.route-info ol{padding-left:21px;margin:0 0 18px;color:var(--pink)}
-.route-info li{margin:0 0 8px;padding-left:3px}
-.route-info li a{color:var(--ink);text-decoration-color:var(--line)}
-.route-info li a:hover{color:var(--pink)}
-.visit-art-link{margin-top:auto;font-size:14px;color:var(--pink)}
-.visit-bottom{margin-top:24px;border:1px solid var(--hair);padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--wall)}
-.visit-bottom p{margin:8px 0 0;max-width:65ch;color:var(--soft)}
-.visit-bottom .visit-primary{flex:none}
-.companion{border-top:1px solid var(--hair);padding-top:10px;font-size:14px;font-weight:600;text-decoration:none;align-self:stretch}
-.companion:hover{text-decoration:underline}
-.controls#catalogue-search{margin:32px 0 0;scroll-margin-top:84px}.controls select{font:inherit;min-height:48px;background:var(--wall);border:1px solid var(--line);color:var(--ink);padding:10px 13px;border-radius:8px;max-width:100%}
-.controls button:disabled{opacity:.45;cursor:not-allowed}
-.controls #surprise{background:var(--pink);color:var(--black)}
-@media(max-width:850px){.visit-routes{grid-template-columns:1fr}.route{display:grid;grid-template-columns:minmax(0, 36%) 1fr}.route-art{height:100%;border-bottom:0;border-right:1px solid var(--hair)}.route-art svg{max-height:220px}.route-info{padding:18px}.visit-bottom{flex-wrap:wrap}}
-@media(max-width:520px){.route{display:flex}.route-art{height:170px;border-bottom:1px solid var(--hair);border-right:0}.route-art svg{max-height:170px}.visit-bottom{padding:18px}.hero-actions a,.visit-bottom .visit-primary{width:100%}.controls input{max-width:100%;width:100%}}
+/* Closing inscription, under the same thirteen stripes */
+.final{position:relative;text-align:center;padding:calc(clamp(28px,4vw,44px) + clamp(56px,8vw,96px)) 0 clamp(48px,7vw,76px);background:var(--blue);color:#dfe4ef}
+.final::before{content:"";position:absolute;left:0;right:0;top:0;height:clamp(28px,4vw,44px);background:repeating-linear-gradient(var(--red) 0 7.6923%,var(--white) 7.6923% 15.3846%)}
+.final .kicker{color:#f4b9c6}
+.final h2{max-width:16ch;margin:6px auto 22px;font-size:clamp(38px,6.6vw,80px);color:var(--white)}
+.final p{max-width:64ch;margin-inline:auto;color:#cbd3e3}
+.final a{color:var(--white)}
+.final p:last-child{margin:22px auto 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+@media(max-width:850px){.visit-routes{grid-template-columns:1fr}.visit-bottom{flex-wrap:wrap}}
+@media(max-width:600px){nav .wrap{gap:12px}nav b{font-size:22px}.shelf{columns:1}.exhibit{padding:22px 18px 16px}.stats div{flex:1 1 45%;border-left:0;padding:10px 8px}.seal{padding:13px 16px}.hero-actions a,.visit-bottom .visit-primary{width:100%}.controls input{max-width:100%;width:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head><body>
 <nav aria-label="Exhibition navigation"><div class="wrap"><b>HIM</b><div class="links"><a href="/">Home / roast</a><a href="#visit">Visitor guide</a><a href="#catalogue-search">Find an exhibit</a><a href="#verdict">Closing verdict</a><a href="#founding">Founding register</a><a href="#threads">Thread exhibits</a><a href="#later">Later exhibits</a><a href="#vault">Vault index</a><a href="/him/galleries/">Visual annex</a><a href="/him/formal/">Formal roast</a><a href="/beliefs/">Beliefs</a><a href="/charter/">Charter</a></div></div></nav>
 <header><div class="wrap"><p class="kicker">December 1–18, 2026 · Closing exhibition</p><h1>HISTORY IN<br>THE MAKING.</h1><p class="title-sub">The public HIM Museum has reopened.</p><aside id="reopened" class="seal" aria-label="Dated reopening notice"><strong>Reopened by the founder · December 18, 2026</strong><br>The founder has directed that the public museum reopen for independently reviewed additions. The original closing exhibition and all earlier records are preserved. Its historical notice was: “The museum is closed to new exhibits.” New rooms will be linked here only after individual review; private material, duplicate or filler exhibits, and new spending remain excluded.</aside><p class="lede">Eighteen days of fastballs, diamonds, furnaces, scorecards, pink typography and a remarkable number of domain names. A public, source-aware tour of the archive, with an independent roast by El Niño.</p><div class="seal"><strong>Historical closing seal · December 18, 2026</strong><br>Existing records stay preserved. No new creative sessions become exhibits by default. The source archive remains distinct from this public catalogue.</div><div class="hero-actions"><a class="visit-primary" href="#visit">Choose your tour <span aria-hidden="true">↓</span></a><a class="visit-secondary" href="/him/galleries/">Explore the visual annex <span aria-hidden="true">↗</span></a></div><div class="stats"><div><strong>136</strong><small>Source IDs in Dec 8 census</small></div><div><strong>63</strong><small>Thread accessions catalogued below</small></div><div><strong>43</strong><small>Founding register entries displayed</small></div><div><strong>0</strong><small>9.9 diamonds independently verified by this desk</small></div></div></div></header>
